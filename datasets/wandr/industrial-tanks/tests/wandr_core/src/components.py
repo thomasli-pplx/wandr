@@ -60,6 +60,13 @@ _BROWSER_RETRIES = 2
 _BROWSER_RETRY_DELAY = 3
 _BROWSER_SETTLE_DELAY = 3
 _BROWSER_JS_DISABLED_HOSTS = {"www.tomshardware.com", "tomshardware.com"}
+_TLS_ERROR_MARKERS = (
+    "err_cert_",
+    "certificate verify failed",
+    "certificate validation",
+    "ssl_error_",
+    "tls handshake",
+)
 
 
 def _env_bool(name: str, default: bool) -> bool:
@@ -295,26 +302,43 @@ def _browser_page_options(url: str) -> dict[str, bool]:
     }
 
 
+def _is_tls_error(exc: Exception) -> bool:
+    message = str(exc).lower()
+    return any(marker in message for marker in _TLS_ERROR_MARKERS)
+
+
 @retrying(attempts=1 + _BROWSER_RETRIES, delay=_BROWSER_RETRY_DELAY)
 @on_error(handler=lambda _exc, client, *_a, **_kw: client.reset_browser())
 async def _browser_fetch_once(client: Any, record: Record, page_options: dict[str, bool]) -> Record:
-    await resolve_public_http_url(record["url"], timeout=_DNS_TIMEOUT)
-    page = await client.page(**page_options)
-    response = await page.goto(
-        record["url"], timeout=_BROWSER_PAGE_TIMEOUT, wait_until="domcontentloaded"
-    )
-    await asyncio.sleep(_BROWSER_SETTLE_DELAY)
-    text = await page.inner_text("body")
-    page_text = window_around_excerpts(
-        text,
-        record.get("excerpts", []),
-        _FETCH_TEXT_LIMIT,
-    )
-    return {
-        "page_text": page_text,
-        "fetch_ok": True,
-        "status": response.status if response else None,
-    }
+    try:
+        await resolve_public_http_url(record["url"], timeout=_DNS_TIMEOUT)
+        page = await client.page(**page_options)
+        response = await page.goto(
+            record["url"], timeout=_BROWSER_PAGE_TIMEOUT, wait_until="domcontentloaded"
+        )
+        await asyncio.sleep(_BROWSER_SETTLE_DELAY)
+        text = await page.inner_text("body")
+        page_text = window_around_excerpts(
+            text,
+            record.get("excerpts", []),
+            _FETCH_TEXT_LIMIT,
+        )
+        return {
+            "page_text": page_text,
+            "fetch_ok": True,
+            "status": response.status if response else None,
+        }
+    except Exception as exc:
+        if not _is_tls_error(exc):
+            raise
+        logger.warning(
+            "browser_fetch.tls_error url=%s error=%s",
+            record.get("url"),
+            exc,
+        )
+        # A terminal record is persisted so healing passes do not reopen a browser
+        # for a host whose certificate chain cannot be verified.
+        return {"fetch_ok": False, "fetch_error": "tls_certificate"}
 
 
 @aexcepts(

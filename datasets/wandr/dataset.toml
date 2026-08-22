@@ -7,2004 +7,2004 @@ name = "Perplexity AI"
 
 [[tasks]]
 name = "wandr/abm-provider-commercial-provenance"
-digest = "sha256:5bcbcc76b72b0c02527e8f9152b8adf4b7c6515a2dab8c78f8b5740506305763"
+digest = "sha256:5b3e9b88e0f2f32a9923fb3a751ae15d99648340936bbf6d8a67a285df0bdb40"
 
 [[tasks]]
 name = "wandr/accounting-ai-claims"
-digest = "sha256:5bbd34e081060e592e0a22ef21f6a4072dd850b51d705c81ff5202c2ebf09f01"
+digest = "sha256:5d7768c81b242eaa5cc36583dbef27798aed0210f0608fb27a0621ae7d97da24"
 
 [[tasks]]
 name = "wandr/acma-rrl-licensee-provenance"
-digest = "sha256:6299632136ba2c67340d27ba965e8bfad01858d0ac110e8bd7dcf7ff6926c022"
+digest = "sha256:e3a4550b5adcb09b9e89124e74f8196e2cf91bc8acdda4436571b2ba4e794698"
 
 [[tasks]]
 name = "wandr/acnc-kmp-consistency"
-digest = "sha256:da51f2744449b150ab8f4edaf704db983fc774ca73e085ec88e6eaa79fa27814"
+digest = "sha256:4b47b36feb1d46435546e61b83741f7da39d7bc50be04283068723a520205758"
 
 [[tasks]]
 name = "wandr/active-climate-hardtech-opportunities"
-digest = "sha256:b89d840f0531447ae88c98496cb3a8c0739d774483b6b43c6b98d54969a24e55"
+digest = "sha256:f19d58a1ac9a7bc15bcb1ca56d0aa0fc6c07cf4802bab807eac6cefe9ced0463"
 
 [[tasks]]
 name = "wandr/acumatica-distribution-partner-evidence"
-digest = "sha256:d8b1ac3b4dd7af5fa13eb28ef88e58046ac9f4e603f9987105701edc26d6453d"
+digest = "sha256:a45a79052f4f4b4ccdb46f61e8edec6ea371df9073b0b3ac9f95a601ec36df14"
 
 [[tasks]]
 name = "wandr/adult-guardianship-programs"
-digest = "sha256:43cedcf2a1304b2ac2f435743c50a4a0d2d6103149bd5a6a7a372753b19b7313"
+digest = "sha256:5fef004ea799585f1e997caab839af33a48d2813e56524dc779e02f294244353"
 
 [[tasks]]
 name = "wandr/adventure-resort-hiring-provenance"
-digest = "sha256:2634c60294efeb73aa470d45c8bd08b303730834c95ee9d1bc3cb04ed7fb8e8b"
+digest = "sha256:6b99f2362d2739afa6c8fcfbb54c2b1f5ff19896e56c966d8e0c3b2155abef74"
 
 [[tasks]]
 name = "wandr/aerospace-authorized-distribution-reciprocity"
-digest = "sha256:2fb4ea967613fd61662edd77de71d21933d224694f4d5633e3ce931738ce82be"
+digest = "sha256:6a8aeb5238396985233cca2e1cc46f0b0a6824d62a30ee88430b62d4f058cb39"
 
 [[tasks]]
 name = "wandr/africa-agribusiness-operators"
-digest = "sha256:5921bd51a2a57f4831aae55470997e8d1b7c8cbab2e04bf680b30ecc8f99abc0"
+digest = "sha256:c2e77d885de384beaaca28af48c349784d3a574a11011a78787024cb5d7446b8"
 
 [[tasks]]
 name = "wandr/africa-entrepreneur-support"
-digest = "sha256:e8155b08198394fc6b685a4fea5f95c0b835f54e6494d22b6a21b0ab01ad619f"
+digest = "sha256:1518b00b57944e9710ce9d148ec9ff583afec71c77cf90b15daa6ab23093a356"
 
 [[tasks]]
 name = "wandr/africa-fertilizer-associations"
-digest = "sha256:c235cb8844aafef22b2341a76a6e97cfa9c7d41ce8f8da39deeba0eb10abe72c"
+digest = "sha256:716bc9fcb80812616fab9874629a985f09fbdc1fb5f41c5098e34eecdbe249d8"
 
 [[tasks]]
 name = "wandr/africa-project-attrition"
-digest = "sha256:abf2e409d27ff2a22a3d8f80bb3d38f3449f38990c93c6000f6bb14c1b10c172"
+digest = "sha256:4d9ea3199b752c0d53ac63f501efd8dd435db8741e1619b84bd805290aaefc76"
 
 [[tasks]]
 name = "wandr/agency-platform-partnerships"
-digest = "sha256:16d48cf0a35128ac4b7586fc8551ba82b8170ca2b88281f69fad6601d257f631"
+digest = "sha256:7ac45532554d923de2ef31ac99bd75db780bf48b509af6674c9364f60ee6cda5"
 
 [[tasks]]
 name = "wandr/agentic-ai-soc-vendor-public-capability-source-table"
-digest = "sha256:18284743fc94608fe0876a97391574d73c9bdbeb56a82e3d015427cc94237814"
+digest = "sha256:12faf9f6d179f9eb2798e553fc34cf65197afbb4acf6f55f0ee7777efd64bb80"
 
 [[tasks]]
 name = "wandr/agri-solar-channels"
-digest = "sha256:1442274309a335bfd02899630da5b3ec1c233832957b74f2ab9361c0a952ca4b"
+digest = "sha256:9c799ab041e63576c4739945894a3c9bf60be859f26dabec5056b9d8cbdcf361"
 
 [[tasks]]
 name = "wandr/agricultural-supplier-sources"
-digest = "sha256:e8cfa1f1e116cb788927ac233538df4c6953bcf7dcd63852a301c13644f9b099"
+digest = "sha256:849cd2c17e83a0eebf64ef39bc528aa9b53c07cc6fc3f7de1fc0fbf14abd5f9f"
 
 [[tasks]]
 name = "wandr/ai-builder-vendor-evidence"
-digest = "sha256:4121a92aafa2cdab9785920815492da286f9b9d6e587969dd2b668d49ad43fb3"
+digest = "sha256:ed5a8458658ced03d1eb955a7ffc7acab34a0c53f5e60df9ceb3ba45201685f9"
 
 [[tasks]]
 name = "wandr/ai-capacity-opportunities"
-digest = "sha256:ed203335a97eac3ae76d0dccd919456613eaa92eb0bcdf8cc65105cc84b1f72a"
+digest = "sha256:04823834d50827fabd814cfdfa9c7e05a4901f42f07692e2035d5e7268c26ebe"
 
 [[tasks]]
 name = "wandr/ai-collaboration-signals"
-digest = "sha256:438c0bd91af1abcd86cf5f48d2488a98892599adbcdbfee771c4c8b167e4274f"
+digest = "sha256:cd290e949e2b1ce00c3edd5ed0d6610efb4a50ed0c33f5ff771fb526c57a59dd"
 
 [[tasks]]
 name = "wandr/ai-funding-announcements"
-digest = "sha256:d593692b42f3462be75b8b334f9573d46299d4102610a268396aa6c68d8fc813"
+digest = "sha256:ed57d33644ea1a9d7e9b1667a6d302c1c5c265ba437782fece4da26efdf5096a"
 
 [[tasks]]
 name = "wandr/ai-governance-jobs"
-digest = "sha256:f755edb33818f15cc7bff0dfc184329a667e9edb4ecf90d232f0544d155ed2a9"
+digest = "sha256:5a9a5b2c3377802ec2068c33046d9fae5a61a73d3c7e64edffcf250197f4b6fd"
 
 [[tasks]]
 name = "wandr/ai-gtm-deployability-provenance"
-digest = "sha256:4781b4a5076a0a088e465fb29b632378fd7cc3e7ea8dde5ef2801d90709aceef"
+digest = "sha256:2ced08a3912a067721e0c6213903eb501b55a192fba84333147a1ac62818195a"
 
 [[tasks]]
 name = "wandr/ai-home-operations-platforms"
-digest = "sha256:bacb82671edaad6a4518e2471cda6afc75364eae255017afd234229f2338800f"
+digest = "sha256:c1a650ecec6f0849dac07c8bfffb778689ffe07c585f62751e2aca969befcc46"
 
 [[tasks]]
 name = "wandr/ai-ml-deeptech-program-pathway-atlas"
-digest = "sha256:47c7fdb3160d44581a54fc6ea27256194c68d1355cfb16c167d6d3eff4e3490e"
+digest = "sha256:63fbb39bc3f201fd9d65d52a11f0a1a866760a3fd29cfee13cbc068be934bd8c"
 
 [[tasks]]
 name = "wandr/ai-mlops-vendor-claims"
-digest = "sha256:7e58f236590733c22c3d3c070492e59697cf4f91b956f36e527650d975e14572"
+digest = "sha256:bfd610e99882000fcfd6b372648938ac4f0fe171ec665e753ac98349218036ae"
 
 [[tasks]]
 name = "wandr/ai-model-layer-company-public-capability-source-table"
-digest = "sha256:fbaa3dcf10ad7d5bb87f7555d49bab06d06f3d0a88fe6b58911565ba6b128f41"
+digest = "sha256:5d9b6a39f01a094bbb452ac48ed4ad0bac2a2baffe044f54247627728e74d045"
 
 [[tasks]]
 name = "wandr/ai-paper-authors"
-digest = "sha256:e41b0a1b589e17eb4b7ba204f402a5c1c292b2b56057e8d85d0379cf4af9917d"
+digest = "sha256:7328879b437cce5b1b5adaa8e8c78d4fbcb6ea97cee69469a6c1f7b7be214070"
 
 [[tasks]]
 name = "wandr/ai-roleplay-ecosystem"
-digest = "sha256:6a1e552923fcc88ddc5f807cfc2b94f088ea6063f93c71831c029b1362a40b82"
+digest = "sha256:ceecad8134d494c8fe26de5249c5d743b9083896962aace21e5f8e80edbd6464"
 
 [[tasks]]
 name = "wandr/ai-server-hardware-relationships"
-digest = "sha256:f5621628da36f0a021d8c6739e08db6917850ed10ad1d51f4a1924134f5da94e"
+digest = "sha256:0a53c0c70790b1913c71d0649a1c7e48e25b39b19658321628ffe28d6647c04f"
 
 [[tasks]]
 name = "wandr/airline-pss-relationships"
-digest = "sha256:8fb956ae8f7ffd00f1ebcc53dd5bb953afb79cc1fc4b57e4590de9df6cf2a0cd"
+digest = "sha256:7e78510a87f57f0ae9893da656af92ee2377fef905bc3746fbfa200f38045758"
 
 [[tasks]]
 name = "wandr/airport-biometric-border-gates"
-digest = "sha256:e2b757cf8a2dfbde14ab327407bd5c543c8f2b483f77127491fc31502e0d0ca4"
+digest = "sha256:efd478c8cbbf3214aa169044c86d92a93c3faa7c8987bfac13338547040ce566"
 
 [[tasks]]
 name = "wandr/alaska-food-producers"
-digest = "sha256:7de52ade43acad69eb0e8b2130aa15db4bdd29d4cc495a277fd71d91cf7dbd45"
+digest = "sha256:f6e32350e9567073c255b1e2eb22d4817097163d3727e679530a5ab2cfdc11cd"
 
 [[tasks]]
 name = "wandr/algae-saf-efforts"
-digest = "sha256:29cd6d661310d4aa82495745a8b88ab431d33752e21b5bdd9f97d32911cc77e0"
+digest = "sha256:f6ff42a2c0c3a4aaeaa3a012646cb792c4276dba3e3176b63c48d26e599cb64d"
 
 [[tasks]]
 name = "wandr/alternative-protein-signals"
-digest = "sha256:67e7eed58303661907e0a62b67f6fe8afbdb891696af42c00a1ca385e24babcd"
+digest = "sha256:d890ac967c6b64b43a02128cf79957cf0727f8a94a7d1912798bf80fa898eeb3"
 
 [[tasks]]
 name = "wandr/amazon-business-punchout-capability-provenance"
-digest = "sha256:47c29b6f6686c55f2e4d4afc6e214b08c53ce30f3691b446b472e77a864a4cff"
+digest = "sha256:5fc15a025ee43ddb9ab3abe32766b0198bbf8b3d5922bb4483ff8da57f07829b"
 
 [[tasks]]
 name = "wandr/ambient-food-3pl"
-digest = "sha256:7bd31da90576f51980fca6c5470ab83ceeea1dd70f3147a402235883cdb90213"
+digest = "sha256:80702397646d98058308485e03ec7e60f3c8a3b8e80e5f658caa52704a828c95"
 
 [[tasks]]
 name = "wandr/annual-report-compliance-calendar"
-digest = "sha256:d1674cc4a39c84b0484f1778a68b52dfde824be3935249543a1afa2d37b87f1f"
+digest = "sha256:60dc3f56a777b392e694c89379046cff743b48a99d4429ba21ea1c4ce293613f"
 
 [[tasks]]
 name = "wandr/aquilon-comic-universe-volumes"
-digest = "sha256:3df9a2d777f12d65a77a11ccf6f003103d257d5a2d357348b672ce614c7684f3"
+digest = "sha256:6db3b4b55fb86fce113db6baf7a5c92e8803bbb987c489c689deddcc73f13c2c"
 
 [[tasks]]
 name = "wandr/artisan-brand-visibility"
-digest = "sha256:a3b92084725e9f1f8caa31d92728d2b05e30222d32f0c2c62e6f8f1b59688526"
+digest = "sha256:77af20ac1a3339854f995bcbc4a1a1d6b26896739f15340d85b8374ada7d7bd9"
 
 [[tasks]]
 name = "wandr/assembly-equipment-channels"
-digest = "sha256:24e5633658fe32c89cf09581a3109a37d13eeef20791b568ef959d4d5b93d5c9"
+digest = "sha256:d97284778593c96ae746414861f39181e92e6c27a6da8330f1cc2ea4b8282a6f"
 
 [[tasks]]
 name = "wandr/atlantic-canada-tech-company-ecosystem-evidence"
-digest = "sha256:f0984e7ae0f1ef9742473d082c7b91bca0b30fb345c2a3fd408bfe1bfa1766c2"
+digest = "sha256:2bc0b0a7dd5f1170a55216b264eda054be1af548c30bc61ec1a3081294361b5b"
 
 [[tasks]]
 name = "wandr/au-letterbox-product-presence"
-digest = "sha256:e0aabc4538d70a6e243ddaff16d8fb2d2baf3d3ce2d49a51887923e760c1eeee"
+digest = "sha256:2da8d4cbdf66e8078ea748897799d4bf1e76cb504ae9e691259c87fdcf537fa1"
 
 [[tasks]]
 name = "wandr/au-member-state-policy-actions"
-digest = "sha256:53db6f8b54d60504bc7d7b9664ed97845bece9c11bccd03ecd1c9256c93f55a7"
+digest = "sha256:88c89cda28693108fc9bedb1c0fdffc29e749e87bfb370ccd3f6a8afb10807ea"
 
 [[tasks]]
 name = "wandr/audio-gear"
-digest = "sha256:582ea18afd86849246743be6e10eeef305c25351be98382a73a64de94ab01bdb"
+digest = "sha256:144b03e1bfce1ef7f03c8873e7155e7dac8672fb2864a6adc6311a49fa1e7947"
 
 [[tasks]]
 name = "wandr/audio-gear-relaxed"
-digest = "sha256:fe321eebef12844628d1249472b782700f007021e4f24ec2a92d06c18be3975b"
+digest = "sha256:9bde85c97b1d8c894f66a329117456f86612ecf75edd072566e217c2eab2b074"
 
 [[tasks]]
 name = "wandr/australia-education-agents"
-digest = "sha256:6724d864e23250179d31629050f69a867a2624598fe68a8d3d0829cb703961b8"
+digest = "sha256:94962f41700e293160f276968995d548ebec94aba6122132cc9016a6886ed933"
 
 [[tasks]]
 name = "wandr/australia-food-equipment"
-digest = "sha256:2f0e0fe5a920ccdf639b81b7b597098fdeccc20c3eb5c449e1cf3b8efb15f451"
+digest = "sha256:18c29da9cee1256988a507cb00bb25f2fc9b94ec3c9eb090797e1fb797c7f268"
 
 [[tasks]]
 name = "wandr/australia-philanthropic-giving-event-provenance"
-digest = "sha256:8b0057ed57a1a1578b012bcb231e085839f571f9b646037617f80453cc707d1b"
+digest = "sha256:fc8389ecea2a190c89acea0e2ec708beeee968a4787910604ef87727b2eef32b"
 
 [[tasks]]
 name = "wandr/australian-potato-export-evidence"
-digest = "sha256:c05102e1406f8b4d86905c0e68be0ccf1f2dabb75bf420fd2b5c2c03678eaa64"
+digest = "sha256:d57a88bd94c1e4cd20662df4a2de014bbf1e4567bcb6e4e646be206858bcd182"
 
 [[tasks]]
 name = "wandr/australian-universities"
-digest = "sha256:d243150f3e24fdc16a9e75b0b200947ea6d5de4261c433f0aa12825ea0b8900f"
+digest = "sha256:e1040f0db11b8e7307f582576a66f53f6e2006944340f24b3135fdea80c040dc"
 
 [[tasks]]
 name = "wandr/australian-university-representation-architecture"
-digest = "sha256:958e0eb60053c076049a5aac5599d9d821f4fb377c8071eedf3179b9a497e1a3"
+digest = "sha256:fdb411e06631c9e4468f0c1a535218089c9edc239882f32cf793a72b2833d7e4"
 
 [[tasks]]
 name = "wandr/australian-vrfb-atlas"
-digest = "sha256:841d2e77cfeacbf36e19cd8281ac37440bc12d5545836e4ee9f6940ee6eb2c73"
+digest = "sha256:65b5628c1ec3cd39503a3d70dafde6f07572419c97c10c4e1930d1ea89e15829"
 
 [[tasks]]
 name = "wandr/automotive-ai-sales-workflows"
-digest = "sha256:fbd6987e38951346031f0e9587b8eba04dc3952da26650b6a546a9fe6b8fe0fc"
+digest = "sha256:d225ae49919d0078dccc24f73aeadc098abf858f61f55e6640ead7f02df9526c"
 
 [[tasks]]
 name = "wandr/aviation-ad-sb-adoption"
-digest = "sha256:57a4a1105d44a4500c353deac233435f8db31f0b27e00779bf5914186520b7a2"
+digest = "sha256:04a4c8dc549fd085424ab2e75a902932b2a81ae58c3209abeb3f7b4499dfcd02"
 
 [[tasks]]
 name = "wandr/aviation-provenance-programs"
-digest = "sha256:d5f441bb7ff137c8cf79da4f5e3e795bf5a158542b953e54743fd7099f0faa28"
+digest = "sha256:b04b7b0b6265a825f9662697f77ee715494d3d05959e62ea2303baf78fd0af1e"
 
 [[tasks]]
 name = "wandr/azerbaijan-transport-climate"
-digest = "sha256:5366c554d87dec5d8bbffd9473b09465ab040b8a21b51f86aef8cc377a09061f"
+digest = "sha256:7204b7af8c182ef7ee518710b70579690491a097e40121d958353d60c18157c9"
 
 [[tasks]]
 name = "wandr/b2b-integration-reciprocity"
-digest = "sha256:48af0a8c73cdc72a9d060900b86fa02e071f780d49b168fe6faf101a8d445063"
+digest = "sha256:ae05bb10d24c8362022ea8e9b1503a06c069f8bca704a66ed481fd05ecb6e80d"
 
 [[tasks]]
 name = "wandr/bag-palletizer-suppliers"
-digest = "sha256:f94999f45f3a54463f3733cd494c442bd5ecd03a1e9a8071d49c13f8d63aa94b"
+digest = "sha256:947dd7b738666b4e8b185e8644db433ae969dc1e5819239606eb5a61f9e60848"
 
 [[tasks]]
 name = "wandr/bali-laundry-suppliers"
-digest = "sha256:3424fad3412c836f23cf5ea92c78cf9910a6a4823fe35afe7e6d221a37a4c3b6"
+digest = "sha256:2197da7906ca279959c57662aac07e4b39d117de9bdbb83061de096ba970da04"
 
 [[tasks]]
 name = "wandr/bar-restaurant-ops-software-catalog-source-table"
-digest = "sha256:2f2c7a201c1dd0ef5d45ab46a6f179f7ded560e280d772da48cf34a49d386c24"
+digest = "sha256:9e4cf59a122ad3f5ea2b9f57de1294cf56b1368b1435c470a78c891a3aeaf4a7"
 
 [[tasks]]
 name = "wandr/bc-mechanical-procurement"
-digest = "sha256:d4688f746e93257c2f9292257104d07a109257d159b9e02be862457e715b3230"
+digest = "sha256:fb4523c09c958802fb9ee48968c6a1b02a9e4961e3721d03f2ebcf4b2a97d718"
 
 [[tasks]]
 name = "wandr/benefits-policy-sources"
-digest = "sha256:56d4f53e81a4c721424547faff4f5890311298e79a04045a9539e42b1a90c3cd"
+digest = "sha256:74ab21b912b868e8aad132f6290afeebc52d3ff268ca6a96603c6ab71d64363f"
 
 [[tasks]]
 name = "wandr/benelux-health-retailers"
-digest = "sha256:51fcd34facc6316f407f374fc4fb57d47a2cf4fa5fe0257f5bf1d500f63b4c0e"
+digest = "sha256:910ddb590bb0ac914e789d4cd3c0124cc45c84108ded4f7a67a98f29f886a675"
 
 [[tasks]]
 name = "wandr/bergen-county-nonprofit-landscape"
-digest = "sha256:6d6cc5535f3d80b6efa4cd739406ee01eb52b0b360a39c3c79c93a795986a7c3"
+digest = "sha256:c014c0e7fd5c671fe125f94b182a272ba22682562631fe7c1853939fb136f033"
 
 [[tasks]]
 name = "wandr/bess-warranty-sources"
-digest = "sha256:786a869d8d6a68223778d155eeb094ff97d243a489342d80a5f1e8f29d39a713"
+digest = "sha256:988e77a96c08215466b32cf6f1ffc48519ed2aa182af70db07f9414e3e3a0059"
 
 [[tasks]]
 name = "wandr/beverage-expert-topic-provenance"
-digest = "sha256:8a8688633b5590d84512d12286f38fded7805bca78b525b2c0af6753c5d583a3"
+digest = "sha256:37db3d108f15198852d684db4073d095beda6ae58560b64c13b3e2684150a8ad"
 
 [[tasks]]
 name = "wandr/bi-analytics-ai-capability-provenance"
-digest = "sha256:304c6ac1fd84080dd30c3e64a3a857e4109af593202b30b9104d0888e7b8249a"
+digest = "sha256:fa82f2b9f53059e6e90c8e0ddf6c5e6ba94fa1059ef0628108559db3d452bd1f"
 
 [[tasks]]
 name = "wandr/biglaw-ai-practice-public-signal-evidence-panel"
-digest = "sha256:389f7e452db447576bdd4f8559f499587f961a8ca7a948eb554aa0b58635fffb"
+digest = "sha256:a05573fa1c03802ecff8482b19c7f24af332870f5b4db2c6ff0c11d2e99a6530"
 
 [[tasks]]
 name = "wandr/biotech-china-decoupling"
-digest = "sha256:25b985845ea2359f84485ac1af70717baad165bedb98f2a1a90028bf5306d6e4"
+digest = "sha256:6c53f8851b38642870b0a7eb9e505208f4db464812368ff5bb474edac1218caf"
 
 [[tasks]]
 name = "wandr/board-portal-governance-content-tool"
-digest = "sha256:55bc606b31de1c3298a664e30679e0485591759ef2994c935091b402d56595ed"
+digest = "sha256:bb09b0eaedbd47859f6132e54b71cae9c35a6c4772c2acfdf0e9db86d75e98a7"
 
 [[tasks]]
 name = "wandr/brazil-ev-claim-audit"
-digest = "sha256:2bfe5ec815d044db610dba87d0555bf5207e0f070a2a95574d0f78536d120bbf"
+digest = "sha256:a4a9cb5e2b00fd5bc1adbe1a9148d79ecf500369246daf37071666f53c50cfba"
 
 [[tasks]]
 name = "wandr/bric-state-workflows"
-digest = "sha256:28acd616bd00c52fd315aa721ad4c2331705304dd4eb0d9efe1a4a6905652367"
+digest = "sha256:35f0cbb4bea9292f0cc4b8913a469408c86b11a9816e769e3517f080453be86b"
 
 [[tasks]]
 name = "wandr/business-banking-products"
-digest = "sha256:d31785c788989561d5906928a3d9a229ce295dbe3cb7adf92162ec83959e1f83"
+digest = "sha256:c4974893da43e2be429b34b2c0e078f1b964ee199e3f564fc302d6484cab98e1"
 
 [[tasks]]
 name = "wandr/business-restraint-decision-event-provenance"
-digest = "sha256:e5ccf452e1b3be7187f379bec09d25cd5e7c5d188f782b11e4331ae9ac98d816"
+digest = "sha256:fd92a3fe91bc03291f6da84a0c2463119728e305a61bb3bc9c29a61d7c0db87a"
 
 [[tasks]]
 name = "wandr/california-hydrogen-public-events"
-digest = "sha256:26e84b2aec1013c7fe8c1d62c6654f26e824d990dda7311593abb9d4584448b0"
+digest = "sha256:ee36564043d9c81a65876ae6518145a815ce770a12813e40b11988bb2b29abd7"
 
 [[tasks]]
 name = "wandr/camera-module-sources"
-digest = "sha256:3b9c75bb3297a624972cf165659dfe14d33d46e5275d907d1bf83033d0a61974"
+digest = "sha256:07ecbddd99d4c6de9eb825ed99185f18632ce3bd57c50d83039a28a657f18f77"
 
 [[tasks]]
 name = "wandr/campania-farm-capital-evidence"
-digest = "sha256:3f0b59e61cf0fe13d8da699aa0a5550023ed7cf735499c1901ee6f38286a450a"
+digest = "sha256:afbf96c31f0fab4aaad5bec96fcab1ee9c2f861c6afa7126c0926e69fa8f6894"
 
 [[tasks]]
 name = "wandr/canada-bottle-packaging"
-digest = "sha256:2ab3526e6875801c6282b204b8b2d132c51979fa09f0def62be749c0054939e4"
+digest = "sha256:0fd818114364ee8feec353131d81f88cb9cd52afae4df5ea0f602a50000bbd75"
 
 [[tasks]]
 name = "wandr/canada-competition-bureau-merger-dispositions"
-digest = "sha256:c203ac82323014bcbc28e7411039a857a27c43cdc3d62665c6965a3c9c8c1926"
+digest = "sha256:fd105f245c64b71c6713c628fddca81bc0d36a2806c869f5f6433abed7e343b7"
 
 [[tasks]]
 name = "wandr/canada-copacker-capabilities"
-digest = "sha256:d15a854009d82319b9bc318b73369a95163f2413d64d528f5efa87a631ba80b8"
+digest = "sha256:8c97cf4c053bb91a09a9d274552e590c88b39d04a8fcb16c384b2ee2591b942a"
 
 [[tasks]]
 name = "wandr/canberra-procurement-advisory-contracts"
-digest = "sha256:a550e3a99c92ded2dd65434eab187c9a728d297034becd1c474cf3cf4851580f"
+digest = "sha256:a5555b3475b91b159c679ccab334310a131bd1da4504615ac92ebf18640b7f3e"
 
 [[tasks]]
 name = "wandr/cee-heat-operator-regulation"
-digest = "sha256:9782962a280d4c877f716d07c1013ce063d1505a33088a60950310d0a5c2b0ae"
+digest = "sha256:893343f6fa361bfdfbb019adeb5a3e4d9f703c88d53403895e9e6a1ae466f93b"
 
 [[tasks]]
 name = "wandr/ceo-cfo-appointments"
-digest = "sha256:d2136576cec5ae2a144d1727a375b5166d38510808d30a7e77297de6b4ed2ae8"
+digest = "sha256:5fe4f643ef8178e99dc4e614847dc4ef5335df24b9fa25be16a23ac7c72e1ef0"
 
 [[tasks]]
 name = "wandr/cgt-cryopreservation-bag-distributor"
-digest = "sha256:cca9e72d9f63ad643c56116e8a1d4cbc8d70c1b1b9277646f922e2576b4995b8"
+digest = "sha256:946e4a358a4de602a94c5dced6d27b907551f698c2f7ab4787ba39ed05954d40"
 
 [[tasks]]
 name = "wandr/cgt-cryopreservation-bag-distributor-sales-map"
-digest = "sha256:7474c10cb25c97b48c8de3f1ecf4ec622aa2cc285d7d9b5a6b5870c497e727b2"
+digest = "sha256:74f80cc6bc6bb9e42d7408ae96d92145116f0a3088e544332ec6b9e9c9d19863"
 
 [[tasks]]
 name = "wandr/chennai-trucking"
-digest = "sha256:115f40d77b23f7b29a65ed680478d92c7fbea762129c4258f0c03a73db06eedb"
+digest = "sha256:e52164ce50bfe06a3def7bebf5ed99e8d937828f91246b14f439623f93ec42e6"
 
 [[tasks]]
 name = "wandr/chicago-turo-vehicle-unit-economics"
-digest = "sha256:6b7e8aa48c8daeae4a568d9ae4074134e888db559d0794ba104bfdda48eb4b14"
+digest = "sha256:a2a46c7a8d90370884aa95dfe20f689fa03e69c15b767b9b3a8f122755fd3b28"
 
 [[tasks]]
 name = "wandr/chile-industrial-decommissioning"
-digest = "sha256:e6eecc2b6103364e52f94f5738e86b7555991ab55cf568e65ef1529d0866fe34"
+digest = "sha256:4803b7ed025d90e7c7b50d73e3832b6787de48a242e3af9ccdec88973680536f"
 
 [[tasks]]
 name = "wandr/china-satellite-industry"
-digest = "sha256:bb7698e995b2dcf6ada64e2cb1efdc4b9b0876c358abea6a821ed9cdf5065e36"
+digest = "sha256:4bc9b75fbed6ccc5fb6ec26a5936845be29bd3a38c8d18be006754488530650d"
 
 [[tasks]]
 name = "wandr/china-semiconductor-footprints"
-digest = "sha256:6502d7d9d7c64156499490bd37b6b43a0db8521b32d6fcda7f2090013577d491"
+digest = "sha256:8ee34d79424768baad68db073665a6ea177265ff5326e081c211a5e68d2accb0"
 
 [[tasks]]
 name = "wandr/china-tech-self-reliance"
-digest = "sha256:e6c0a0a48b96a52b751cce8f58710900a48c026e179b89d29d5825ce3ee0c47b"
+digest = "sha256:3f1ee8664fffec8c6d2034bd561c5577e81ce7a34e4572a97e8d501d7b01e4ce"
 
 [[tasks]]
 name = "wandr/chips-funding-status"
-digest = "sha256:b8aa7b1b78d287d37b9d55b3e4e717bad72ca5111291eea5bcb1e378563e3d42"
+digest = "sha256:a12bbeedd12bbe53545ee4c64b585af22eab2869f8ceab374db5a5407e6ac693"
 
 [[tasks]]
 name = "wandr/christian-radio-network-contacts"
-digest = "sha256:2fce28427ab0e4f89c9318d079c24a29bb9faa8b048548907a167a67e2a10a90"
+digest = "sha256:7957cb11cfbcffac6d39147d3f3e857b34a8afcf40c1699c76df38491a65ff4b"
 
 [[tasks]]
 name = "wandr/chrome-rod-disclosures"
-digest = "sha256:7e186817355e3e886e575ca5a705ebf87a0f4d726f8b595446d5b1ce4c388557"
+digest = "sha256:71c6195f9ac9968173f51d62e20de5bfdfd0c74ad087755ea808f5863b76a2f1"
 
 [[tasks]]
 name = "wandr/cisa-ics-cve-provenance-reconciliation"
-digest = "sha256:a051b1dff7608d1163165a4f2692ea542bc64ae2805fd4dd7cad0cc1a3af197e"
+digest = "sha256:cd9c398e9db636a5a1632d7d4c401e08ad0ce400a5469211db7aadd10cb75b71"
 
 [[tasks]]
 name = "wandr/claude-public-relationship-evidence-graph"
-digest = "sha256:250f0589efe1fd99687e147a312bf3b6ccfcf1240f2c000f55b611496f1c5e82"
+digest = "sha256:fc32461fb84852296e935ca91a87470b54dfb6cd067056dfe2d3b554218d99de"
 
 [[tasks]]
 name = "wandr/clearing-infrastructure-capabilities"
-digest = "sha256:3790e36d66077764d0841e9bdc5f493bf6c37802672baa246e94a509c2621f53"
+digest = "sha256:fff1ee4f01184148aaa2413235d8c263ec0df4c1e19a1791121d12b83794c21e"
 
 [[tasks]]
 name = "wandr/clm-offering-evidence"
-digest = "sha256:a1dbe34110f8cacbb74e0abe53af6f213b608621ce7e8ded3bffc516f712d5f9"
+digest = "sha256:41b5d55593e3706daf682241512b4459cf6a0db9141e95a01477b0599226c89c"
 
 [[tasks]]
 name = "wandr/cloud-ai-service-launches"
-digest = "sha256:a91be3643c00f3589c2a04d20ae38c7efce783714b61a33f276040d60c9e5ee1"
+digest = "sha256:cde09988bdc673b887db106726f779da29a97cf0de1edd0859e38da8353a65aa"
 
 [[tasks]]
 name = "wandr/cloud-ai-service-launches-by-provider"
-digest = "sha256:4b7c7ff710ffe37fab997a9641abf55a93cbbe188fff5629d33704d9b708c621"
+digest = "sha256:6dcc172bae6788c3e2b409887d2b9d815e9348c57295c923ab76153e24f0bf48"
 
 [[tasks]]
 name = "wandr/coding-agent-protocols"
-digest = "sha256:688c6030eefa88c49001d4a0500d885195873da4e7241777edbf615b1efa9f55"
+digest = "sha256:9da314d95d95f7b4eb8fd70a3e28bae8318dc76be17ce056c4eb24f7f7c71306"
 
 [[tasks]]
 name = "wandr/commerce-integrator-evidence"
-digest = "sha256:65a2f96f112573d2bed2e0753c4488561af12e5a3034f37686f0ad18cf3a348a"
+digest = "sha256:1cc8798bdff78b27646b8a287f3a2135fbfcb0014e30d9529484073172831dae"
 
 [[tasks]]
 name = "wandr/community-association-software"
-digest = "sha256:33545bf5403cbf9331925c01aeb662578f02da27c69e620cc4640ec260a592f1"
+digest = "sha256:93c2080b190be6c2519e016d6592a319e891f1f936a94f1d331bf10aa918b680"
 
 [[tasks]]
 name = "wandr/community-cards"
-digest = "sha256:8fa450ddf9f161f6398ad4e7cc3c4246004e64d0be55ade28592f118c7f2d449"
+digest = "sha256:7f2e47b85e0c1f221c02367d8770dbd6d055d737683ae879535919d8f68021b5"
 
 [[tasks]]
 name = "wandr/compact-cea-systems"
-digest = "sha256:73e83779f3612f525a387f8193e5e89d4f844119c4a22df7d0e7a6dd635ee78f"
+digest = "sha256:07de38a3060a0f7441560c9a2f7e180b51c78d6ce917712cd13095dcbe9dadd8"
 
 [[tasks]]
 name = "wandr/concrete-tool-presence"
-digest = "sha256:04159085a42910b832b735b6c8d0d562fc3f1f0f974af49a4088c4a991d4db79"
+digest = "sha256:d4710a34c85e216d31a293be57675358aa5405266883f787f1d76e321737f203"
 
 [[tasks]]
 name = "wandr/construction-3d-printing-deployments"
-digest = "sha256:3721931a92f06971e999010e6e8a0deb250f8c3df70259aeba6ae7807ce9ef92"
+digest = "sha256:6baa19772ca892e096b3fcf45b58da015220bcea0589339580f7c06b169155ee"
 
 [[tasks]]
 name = "wandr/construction-lifecycle-capabilities"
-digest = "sha256:f55862d0cd8f044dcbf9876a6f3be0f294fbb08950a806ccc15a7e18f3282db9"
+digest = "sha256:e7f7c0e5b8cacc6b91ed9164a86e34b68bd50c2ae798e03a302c8e2152368aff"
 
 [[tasks]]
 name = "wandr/construction-saas-public-evidence"
-digest = "sha256:60afab17480226574560072d48a62b5f7b63e91047e3d5bcb188cb3bb1aafbed"
+digest = "sha256:6ac20102a9d7531a1cbc0f9eec625d389257cb819148b0584f136951781eb4f6"
 
 [[tasks]]
 name = "wandr/consumer-accessory-product-provenance"
-digest = "sha256:ed95d9924e179b08d2d7c80d7c60b2ff8780372ec6269f7462f64cf3180af19a"
+digest = "sha256:ad45e34b9eb7536cea8a70e6bb0d1aebefcc5cc9c0a0788378d25ca6b3789e75"
 
 [[tasks]]
 name = "wandr/container-shipping-providers"
-digest = "sha256:39c5c11c2d5a999d057265fa7b8e8651e39bb8c2393db62633760afbeaad80c4"
+digest = "sha256:3bbc56c57b6743153dcb264b909256aba2c88cd915f7e905383c7c445d04542f"
 
 [[tasks]]
 name = "wandr/cookware-provenance"
-digest = "sha256:c35d2bc3a33e152adbaaebc098c06efbdf54654f1b72a54a95bfa1c65b850e2c"
+digest = "sha256:1de7720dd5160a7be6b9588ba2cd62cfc18c618b699767729b151e403531741d"
 
 [[tasks]]
 name = "wandr/copper-induction-furnace-provenance"
-digest = "sha256:61d9dba3578f083de151f2c3e3921a50850952f59821a43a86f928b79787fce2"
+digest = "sha256:0eadbd0b133f9a9aff4961c06d84ff67fbb8cca5e9944c59d27ebe33ebc26dd2"
 
 [[tasks]]
 name = "wandr/cornish-art-school-website-content-inventory"
-digest = "sha256:c61496d16648a0d0406b600a6b1e2bfca79be377361b6ef22bdf1e331003a8a1"
+digest = "sha256:623a126b666630a30642e9ade321b08898745f87342e9344c15927559efb9ea6"
 
 [[tasks]]
 name = "wandr/cosmetic-manufacturers"
-digest = "sha256:335a965d809fb768234e8a04de39856c70678a8c147c4f175764a04c25f0edd1"
+digest = "sha256:2637c2075997d736b38e9eb0a05cfe7efbdb1c37c28efb8290f9339afe00d8c0"
 
 [[tasks]]
 name = "wandr/counter-uas-developments"
-digest = "sha256:ec91da198c969bf79bb297d8963f549b7ba479840b9265101cc8ae66f4a0f9e0"
+digest = "sha256:735c869758d832b08b03183d151dd07b6cc9db4925261cc9ed26ec1c41148e7d"
 
 [[tasks]]
 name = "wandr/craft-breweries"
-digest = "sha256:3f34c2c53b6195b201e159df71398773825a9914a398330d11fe0918eaa63863"
+digest = "sha256:5a950dd14c1498436f1a7480298352b092500b4682d6b51bfce2cd779e20c4fe"
 
 [[tasks]]
 name = "wandr/cross-os-dma-evidence"
-digest = "sha256:22f1bcc25017042f8a7e924f43b5ca4d580e77229b5aafaa72c24b9c15be3d37"
+digest = "sha256:0691002389dec2ba9fd97fd59f90ce4c3c8706f04dec9301cc682bf3801dec3a"
 
 [[tasks]]
 name = "wandr/cve-vendor-advisories"
-digest = "sha256:154617f98417aaa3735a33c7da0ed113b88d5ec36a50b33a0c4e4cc0a19b386b"
+digest = "sha256:b50d254bf377178c45404b996e259442352e87d3e9fd3150d22b47116ab50e12"
 
 [[tasks]]
 name = "wandr/cx-qm-outcome-provenance"
-digest = "sha256:d818e3abe95654b2ae9e0479eb0a490951672bbfd53c18ad53ba985e9de00890"
+digest = "sha256:547f3ef9d7eda354d5fc95cb93053b8e77423a28095f23f0e32e4afbedf3c9f4"
 
 [[tasks]]
 name = "wandr/dach-ai-implementers"
-digest = "sha256:f69cc2bd28df13405b13d47529008291d8e5cba2532343882886462434010bd9"
+digest = "sha256:8f0f6a91a957f85a3a592de575dd320217b4b1a8af2ec6fbefcedc44061afe4c"
 
 [[tasks]]
 name = "wandr/dach-courier-provenance"
-digest = "sha256:093e7f69f0f39aba9f98826fc0e4883eb90d5ae0302fdb016bd0abb3f3e98b77"
+digest = "sha256:524b911bdcfba9fcace1dc407a790d5d737b65c6fe02a17acc796e5db942b562"
 
 [[tasks]]
 name = "wandr/data-center-cooling"
-digest = "sha256:7352d495d763a65e7224d11f85651b0aff9617e851318427ec824506cdbe3dbe"
+digest = "sha256:47c017a3ca894082c21548914b89a6f8a966087c71a13ecb30b3f6bfebe92b63"
 
 [[tasks]]
 name = "wandr/data-center-heat-offtake-relationships"
-digest = "sha256:cc7764d026b2cdc64516f871a63e2f16c994a8070343e34a8408e0e0a68e5fdb"
+digest = "sha256:3757c72a9951b8bd90eed926b70cf309f99da21e5cdd23a3b4a156992fc2516d"
 
 [[tasks]]
 name = "wandr/data-center-moratoriums"
-digest = "sha256:2535695b97338ec12666c29afd85ddd7d6826a78dd9d4415adf883e3876a0f46"
+digest = "sha256:817e95ebfb2e4ec676ee54a9aac832d1e928aeb97e1bd3fbded98322ada944f3"
 
 [[tasks]]
 name = "wandr/data-center-power-advisors"
-digest = "sha256:d5d111b683e0579d01c69b19c177ead9132031f79dedc282f974b3c76a7043ba"
+digest = "sha256:49f1257385f170608433b33948f33559f38152b75c7925ed4d4b1fbb4d137ba1"
 
 [[tasks]]
 name = "wandr/data-center-power-disclosures"
-digest = "sha256:ec1098660c196e69e7ad6882fcf94a6a3d42503310b758097967a20be91b2fa2"
+digest = "sha256:0e188d69b5fc99ff6a92f24b8b08212dc8086fab663f0dfa748b068fae1326f4"
 
 [[tasks]]
 name = "wandr/data-governance-kpi-evidence"
-digest = "sha256:269218a3ea63205688017c751f6ce9ca456fd569e456aa1742242f46a0df04f4"
+digest = "sha256:06601e80bacacb7e056990f0edbf97e999bf6c9787dfee2f759e4081cc0ef2cc"
 
 [[tasks]]
 name = "wandr/detroit-michigan-specialty-contributor-public-credit-map"
-digest = "sha256:c93e6044598f8c7e3d454eb78426963139381e43d24581721c44c2465ed1700c"
+digest = "sha256:40076f7254b1c557566a7ff11503a1b9f7e361835928d7bc7b6befbe23e0a68e"
 
 [[tasks]]
 name = "wandr/devtool-promo-codes"
-digest = "sha256:f4621d0b626cfa465650f834514c337a5f1b11dd4abb968a793bf6d2b1202861"
+digest = "sha256:ead8285140a1b4831395e8387e4152a8dbad743557102bc750d4c8a2909a4082"
 
 [[tasks]]
 name = "wandr/devtools-partnerships"
-digest = "sha256:e517780942c058ea3ef83f3ac2fe1cf5bcd17a2dcd2038cbae7dadf7c00124cb"
+digest = "sha256:f3392e2573e179bc89ac5ccec87cd73b247006f8363d91df0d8486b22905341f"
 
 [[tasks]]
 name = "wandr/dfw-cabling-contractors"
-digest = "sha256:1b42f85ab3825e0f39ddf5366750d70dcbdf132bb88db9d91c5145367e42d5f3"
+digest = "sha256:762315cb8d58ae13d18c6d55861b94398e744a0f8b2bb228e9a84cb55712328f"
 
 [[tasks]]
 name = "wandr/dfw-location-events"
-digest = "sha256:4149e3935083aa50d745a83e5931bb3d2e6410941134fbd34494d89520bb7ecd"
+digest = "sha256:a904cf522f1ec51bce1bc1d6cc826ac9cfe135ba9af689415085992b27e15738"
 
 [[tasks]]
 name = "wandr/dib-nondilutive-pathways"
-digest = "sha256:b96acbd873b4decc260b3dc5dce67829d57b683b25700339cb4d00e63f82a302"
+digest = "sha256:001b4b816b802aa776c40ed91f5c956105735d5d063f50c2ba3e7206be3664b6"
 
 [[tasks]]
 name = "wandr/digital-agency-terms"
-digest = "sha256:ce23c35000e2605c4012b01890c9a15fd460e571bf97545c432b7fc162001e9c"
+digest = "sha256:9de4d85aecdad1ec2274e7c677662a9d41077a2bc7c0557f3023b841107a8a64"
 
 [[tasks]]
 name = "wandr/digital-health-revenue-ops-reciprocity"
-digest = "sha256:a69227d1cd5da98d3ae6472543031a76b79c82b2388d6fc3c88b4dc7866d77dc"
+digest = "sha256:60458c38cc0cfe43ef27b40f73dfc04a8d3d52ced4859d2695b7f7351b6d8bbc"
 
 [[tasks]]
 name = "wandr/diligence-workflow-profiles"
-digest = "sha256:e984a299bcd97040c07b338c4d8650d6b812c2d1c49519f58737f6e87ff13157"
+digest = "sha256:82bf702f7f19075a9d88a917b63e39933d3f0e5f86c68f69b749bd666626010a"
 
 [[tasks]]
 name = "wandr/distressed-power-user-site-acquisition"
-digest = "sha256:8a02f25e8efcc98cc4b00eb4a07d6e24b6fdf2741a4cba7bc1b95aa2ebe2fece"
+digest = "sha256:dac4db94d8e82a24b4ab1aa2fd048068ed847bb063428dd61b105dea643508fe"
 
 [[tasks]]
 name = "wandr/document-ai-product-evidence-facets"
-digest = "sha256:d7bc3ff1dec1ba629b0ceda7c5e4e06e5ea34315b1275da832652ed873b537c0"
+digest = "sha256:57e18b078355c047486066e12177f600708a7fd8c547d617a7812b16c60982b5"
 
 [[tasks]]
 name = "wandr/doj-antitrust-document-provenance"
-digest = "sha256:e3d4f5dc716eaf1a81d65cbf49159239ebf59aa6cf0e27285be2470ad9deda18"
+digest = "sha256:b7802a056fe1e9fc5e16e97ae2e2d09a88a1628371c2cd562f611ec6b36ac05a"
 
 [[tasks]]
 name = "wandr/domain-corporate-linkage-public-evidence"
-digest = "sha256:c079de692fab39e4ad381fd0770d41a840a100d2a28061abb652e3be549e7f98"
+digest = "sha256:d3e1f600d914479ad940e3c98f906fbc35e7c618b446fb4ede0af86dc3b303ce"
 
 [[tasks]]
 name = "wandr/drill-tool-tubular-capabilities"
-digest = "sha256:ce6e3e2c9ea8d46c39c1b217112eea807eb8cbe7bc3bae5cf332cf39a006e8af"
+digest = "sha256:a7e87cc848a64121854c17cad8943d5e1c0f38b6f9e521626fa8e616bff38578"
 
 [[tasks]]
 name = "wandr/dubai-fitness-brand-competitors"
-digest = "sha256:493c0608f3b1bbe656ae4b868ddb627c1bcd0345c2462dfba5aa7dae732d164d"
+digest = "sha256:fc51ef2fbc01571d2fc1a015df15c4142b099d6f0bf8476ddcb4193e0ce03e98"
 
 [[tasks]]
 name = "wandr/dutch-spiritual-influencers"
-digest = "sha256:76d9f6b0b0700309a2ee22d65e978eca21483a15be879122c171f121373b253d"
+digest = "sha256:33e16156b68e40b888ca94aa999b03d77652c8df325f214f1e0cfb940854d248"
 
 [[tasks]]
 name = "wandr/dw-persian-radio-archive-source-index"
-digest = "sha256:7fc6aac8dd636a4ca9bdb944251c6898b01ca6aaf877474f0432efaa810c0894"
+digest = "sha256:6f52ab2ce2d3d2480579ebc8ee45a7393bd22c03baad1726f94cd7cc379b7b74"
 
 [[tasks]]
 name = "wandr/ea-public-register-document-states"
-digest = "sha256:5a80dc73fada74df5a28a5ea3918b48c1852290eefc6032c235925dd1063c98d"
+digest = "sha256:99179b4e8f60bfc710e1e9d279e7f2e9a13d4ef3a38cd0ce768468fa0a878545"
 
 [[tasks]]
 name = "wandr/earnings-qna-themes"
-digest = "sha256:4b0f4f8d0e62b3fbce207c0be978580fd136b058e2101025e566ddec51143d90"
+digest = "sha256:945a6833d33973c825890aa979653b89ddf7f10a9918c7dbe2523cbdfd882dd5"
 
 [[tasks]]
 name = "wandr/easa-publication-relationship-provenance"
-digest = "sha256:7d5e0c6ef96917bbf2c9a84fa528f6be2ea5c1d57d3be7bd642e1c75f75dfca3"
+digest = "sha256:1e1aa21281c99f9e5c6ec45e546c834e60fea0c98ba3c8874c82d3153190eeb5"
 
 [[tasks]]
 name = "wandr/eia-generator-status-date-episodes"
-digest = "sha256:c378948a6d8b4e4082fddcd3ab8c274e5a12820250a5fa559133685d2b548af9"
+digest = "sha256:c30c521b413514e1d471ba8d9af4a1664a6a2cf726d0596fce1860a7c8731b85"
 
 [[tasks]]
 name = "wandr/email-security-claim-corroboration"
-digest = "sha256:ee9f17ae85ce29f9888f045fde8eb872f18fff3a178b31f7d0bdedd01aca6d4e"
+digest = "sha256:d53b53fe6fef1829e38e3cba05e3ea0cad6421fcebbafee9f768a9b10425108c"
 
 [[tasks]]
 name = "wandr/embedded-finance-evidence"
-digest = "sha256:2ea4cf9f7bed6ce8c1378e2bdc6eda3475783f45057228ad951ed269bf87d4a1"
+digest = "sha256:fad7965506dbfeb7273e273e6925d7a424a7d4d5db8d09773b0b3ddd12c117d1"
 
 [[tasks]]
 name = "wandr/emilia-electrical-firms"
-digest = "sha256:dc6154bf36c0a11671586344eb1a1429102aca1421a72f5a6565a70536c8acb5"
+digest = "sha256:cd671b7dfd061b9583229e5cd51d2107c6d2a78b907c0af9e8a7cf3f41533955"
 
 [[tasks]]
 name = "wandr/energy-consultant-claims"
-digest = "sha256:21523f1c79df0546c0aead8b7a98fca91f2f20a51c9f91f5ef6e7e4e40162363"
+digest = "sha256:6eb526202c7b2cd47eec6ed87e8b9583e6efdc066c7d78eaf5d3c790b9a52e11"
 
 [[tasks]]
 name = "wandr/energy-tech-climate-announcements"
-digest = "sha256:c48b4285e92c5e32fbf9507977a73de192e7f2caab981c6ae5c8d9b803541857"
+digest = "sha256:43e20be9dae55ea70e1724505506bb26fbd12504121e108bf559190dd7e5acaa"
 
 [[tasks]]
 name = "wandr/environmental-violations"
-digest = "sha256:88bb5d05a446e10e4d2ceebac8e85167da66ec229199ae2becd4448e045c966b"
+digest = "sha256:04b1270b04b3db4c5ee51a38d8bf9d03e68426aaa69c50ab0ac6f32bbce51e34"
 
 [[tasks]]
 name = "wandr/eo-satellites-2000-2025"
-digest = "sha256:e4f337796033609c15891e7de926d4f9b41b7dfb2005b11b657bf128e147cb85"
+digest = "sha256:483b02ef7c96eb3df4f549176cbc5d1001ff4924f91eb9f82dceb4c71c0532c2"
 
 [[tasks]]
 name = "wandr/equipment-dealer-dms"
-digest = "sha256:15f6ce49eebfc6c4c811622cd6df77b297ce65397381d86a0a39fc59144154d7"
+digest = "sha256:652b2d44533e2b49f32f71a90dc0fa14f354f10ed66c17e15029badca7b61fcd"
 
 [[tasks]]
 name = "wandr/essilorluxottica-2026-frames"
-digest = "sha256:8dcb0aa806d7f2892bd996f18200e0c09dadcf0f0528480f4e5737a34e9814cb"
+digest = "sha256:ae58c6f60509582b5d4120b75abaa72372071e728c7cf94cd36a15ae97e7857c"
 
 [[tasks]]
 name = "wandr/estonia-ministry-lobby-disclosures"
-digest = "sha256:9fc42254037c382d0025d029013e70adfd51dfe8e8551946a72d1cc21498cd22"
+digest = "sha256:b3e9642cdd0ded923baae1961ab2e8bc544bd8c7d48368b64835dc768eff791f"
 
 [[tasks]]
 name = "wandr/eu-ecall-psap-infrastructure"
-digest = "sha256:5e53d8101d3fea79a26e690efe218d45a0c040ac45c543996bf3eeab35e1c6a6"
+digest = "sha256:6913c2a2cfdd8f4138df1fe29e398c4f178ef98bba0b6c8fb0010914b3cca571"
 
 [[tasks]]
 name = "wandr/eu-emergency-communications-infrastructure"
-digest = "sha256:8d6e6f837455b9b1a2648475e9f12b8480c756bbe76f6d289b65326540d770e6"
+digest = "sha256:8d95a6f9d863e048f0729ba0099bd3f705567c57b5df0e08d96bbc2212516626"
 
 [[tasks]]
 name = "wandr/eu-emissions-cross-register"
-digest = "sha256:b64cec8d18a05d720a19931fe9229bff0a47a0785f3b15cccc613e965892531b"
+digest = "sha256:7adf37a732ade87a4c8a9c805ba254f793a5052743fc99f8cc45f703408c432a"
 
 [[tasks]]
 name = "wandr/eu-ets-installation-emissions"
-digest = "sha256:f840bf90a190fd42a7b416bdbf300455ee7d17ba81ec9ed3691905716d692fbb"
+digest = "sha256:99be6f59ef0f4efbc6bc7fbbd2f2296ace6fc7e032a20dc8deb58bce2bb1c314"
 
 [[tasks]]
 name = "wandr/eu-ftl-trucking-carrier-landscape"
-digest = "sha256:2c41be3e2edf26a002535147beccdb7597ecf693aae815e209ac984b15540c1b"
+digest = "sha256:85c6d0773774acb8c3ffe6b1ec1372bcd7f086dc17aa68a011db99544272f0ca"
 
 [[tasks]]
 name = "wandr/european-private-software-scale-metrics"
-digest = "sha256:0c5366cf5b7dce97170be034c2dc9d7d5b8b5b5a871ae5b6d0402c053f5aca86"
+digest = "sha256:12641e05073232ad30859572f2e67c40f3a6abcd5f81d87259644a031d0abc83"
 
 [[tasks]]
 name = "wandr/european-sovereign-cloud-relationships"
-digest = "sha256:8c4480f570d6f1e1af1fb0ac3e866a4334d353aa55a678fc378da364562bc985"
+digest = "sha256:cc4946e57f3e56be2d5f4d902d82ca1239311a452ebff8f01ec8cdd37e454a36"
 
 [[tasks]]
 name = "wandr/ev-charging-host-sites"
-digest = "sha256:5c67a752042b676da8f04b4ab70e23cc61ae66f15a2a75899a0af7b272e10afd"
+digest = "sha256:d87949f66731877a3fee540165075958e3a3f04a4f803dfa0b4173009144a2c1"
 
 [[tasks]]
 name = "wandr/exterior-cleaning-operator-video-presence"
-digest = "sha256:e4c8fdee165bd262c89957e2fbd21564eb8755d5e69117c479f8edfea34cfad2"
+digest = "sha256:3b76185af1b9cb7c92ceef1c736643a8985b65da7f41aef2bb12c25b83d7553a"
 
 [[tasks]]
 name = "wandr/faa-ad-document-provenance"
-digest = "sha256:0b04deda2faff274865f5182ea5dd1f429aac3267bf9553d52afee16a602fef3"
+digest = "sha256:68e23347bb3d37dcd7256c9d3128704efa9d38a7ae3cf2a0180d0467f72fbdaa"
 
 [[tasks]]
 name = "wandr/facade-platforms"
-digest = "sha256:45b5d29c2aa5d7936eeb9860b7ca53694562ed1cb59314359d3a06cdbd5a35b0"
+digest = "sha256:74ac01adee93d56763b86258f9c9d5b49545f635a15e5e29a16591ff6b917c8c"
 
 [[tasks]]
 name = "wandr/fca-advisers"
-digest = "sha256:ce4d7397e8942f14d8e9fd89d10bd4577a38768f26c6e03d206c6f65d80fc816"
+digest = "sha256:d58b55dc79adca2c18d54f65106295289c7b0292848733c6318f185f87dcb7e4"
 
 [[tasks]]
 name = "wandr/fda-device-udi-510k-recall-public-crosswalk-table"
-digest = "sha256:7485f42e615d58c195edba41ff02fe8733990ab2e01152416bbaac9092916a8c"
+digest = "sha256:6b8fdc6135a8de253f608985b0cda47620b4d8643f8b40ce171d5c9929dd871f"
 
 [[tasks]]
 name = "wandr/fda-drug-lineage"
-digest = "sha256:4bdcdeeafaa007a098870b5f7b4d335fb4435c2950fdb0e0aec9a68ebf27ec2b"
+digest = "sha256:5f328486f05c7f50ae8b2503443b8044c7775d74cd7ee6a8ca8ca079f0af3084"
 
 [[tasks]]
 name = "wandr/fda-drug-lineage-relaxed"
-digest = "sha256:01c8173cfcc563a635856f2ce9ae88726672847a8721edc15428551b23ad9e2b"
+digest = "sha256:73cf3000699dd93f394d8b239674e6d5572893d05f4ca5cef7bc0b227582313f"
 
 [[tasks]]
 name = "wandr/fed-it-primes"
-digest = "sha256:e83a28b778cf4e98b573e83695a95893e39098ba9d906929b587345c2895827a"
+digest = "sha256:6827030c7dee1cf9c0550b9af7f7f960250c60bc1e00fabd827c9fa168be477c"
 
 [[tasks]]
 name = "wandr/federal-parts-distributor-screen"
-digest = "sha256:e3b02fe315992410bd96741676f1961765528018db9af5ad8ff3fefffefe0415"
+digest = "sha256:090e95017357f959fcfddaabe33df927e6c480e6c4125b20fef3c33cf7f0e577"
 
 [[tasks]]
 name = "wandr/fiba-u20-women-sources"
-digest = "sha256:34c4e03e8dcf8945eea3c8f728d7b42f0744ab8cf7291b6855896f1f4d471a5e"
+digest = "sha256:ed45f1ed0879464205189c77e38dc5de4b840a5250ff1b5cc8ced7dfe0c75470"
 
 [[tasks]]
 name = "wandr/film-festival-comedy-thriller-archive-map"
-digest = "sha256:54a5011443e4911f3b22686ff10065bd3a9522cbbb6f08a9de7dc9eccf8a579e"
+digest = "sha256:8d17106f527e69fc0b77096d6617407db2080c2d5735a5d089a76bb0a45f8723"
 
 [[tasks]]
 name = "wandr/final-mile-carriers"
-digest = "sha256:cd7084ca560e78a8e08dc3538b5eb02e9ba5080cd9230c813962057d11e48704"
+digest = "sha256:f8c9a784bb83ac9c01fcf7c31104fb5ccbf41f21b3679ed4efcd1854dcdf5488"
 
 [[tasks]]
 name = "wandr/financial-institution-ai-outcome-evidence"
-digest = "sha256:80a3bfec997151dd190a8f1b380ef0b766e3eeb7efee441af1e07f429a2d492f"
+digest = "sha256:d81e323d4dc54ec8763b51e82a30c228ddda5047c4449a3d3f73a692896ab8cc"
 
 [[tasks]]
 name = "wandr/financial-media-monetization"
-digest = "sha256:2684a03b2282f2ec3220cc02e2f07517d87afe95160e6118879db469b8f9f196"
+digest = "sha256:a9db2c0f03ed30e76915b9ec84a6936de4bbd0bf92379b6146a53c4cf34dcecc"
 
 [[tasks]]
 name = "wandr/first-responder-grants"
-digest = "sha256:2c87d6d7aff8c4716512bc49587a9487747d97a1418e7f7a88cf0d76d9c643b0"
+digest = "sha256:617c4a88962622888fc854944472efbc88e3ef9785ccab5bd798afe4dc28ed44"
 
 [[tasks]]
 name = "wandr/fis-bank-product-public-evidence"
-digest = "sha256:735aafc7153dc34b8b0e69a42bc7c06471c9429433a48d4ec35f22c92d7647bf"
+digest = "sha256:32cff0cdae843bd0168bf1cf407feb9ecef8437297d8335a36a14989f78bc555"
 
 [[tasks]]
 name = "wandr/fleet-telematics-signals"
-digest = "sha256:0c8c8229eab73b4cb75d4a78b6738f44039f515341dba7f7ddf84562ebd5a2f1"
+digest = "sha256:00817d5c4b6826310c3767a9437f38c8af1bcb239698d1dce64a16baf164bfe1"
 
 [[tasks]]
 name = "wandr/focal-brand-local-competitor-panels"
-digest = "sha256:6495f426759fb994bd7c3262b7f83d8008701c8aae2e5710821f943c69ac20a9"
+digest = "sha256:339704444e519cdb67ab8fe0faa25148933a215c852e2a40222170c5d64b7fc3"
 
 [[tasks]]
 name = "wandr/food-distribution-facility-project-evidence"
-digest = "sha256:8293bb5a30f0b4a9726aa5e9c9961e6a4defcb590eb02aadf13f40fd2d1914b3"
+digest = "sha256:4950351d540402137750a50f4cb395aa04396b7512eef79098d40a1824272ead"
 
 [[tasks]]
 name = "wandr/food-transport-ops"
-digest = "sha256:ad1471d8852ea407b188a5bbd79cfb4336999b2b7b832dc779d4d4859f064410"
+digest = "sha256:5852c7fe68969815ac93c743a4bc7557989d0387a6ddca459d29ff0b453c55a5"
 
 [[tasks]]
 name = "wandr/fractional-cfo-provenance"
-digest = "sha256:a45829bd87c5a59af511587aa14dce96a04b2b1fd019fc5d4f2fbcc2120eafcb"
+digest = "sha256:d2025c11e6b08903b55db4f9ff7bfff916cc0cdfd718316210523a0fd0a3f326"
 
 [[tasks]]
 name = "wandr/fractional-executive-services"
-digest = "sha256:b01e9261bc8b1cff471ddc20aca717a9c9f0683987d9b5e9d140e76396ea0df8"
+digest = "sha256:43a8984771ad0b2ff94a4204f17eac1ecd0c5f92c3eebf9474767aebb4ecd80b"
 
 [[tasks]]
 name = "wandr/free-trade-agreements-historical"
-digest = "sha256:dde0a759d1789a82570c526262faa6b20b61d111dbac838adb211efac98b4a8a"
+digest = "sha256:61299eb6664199335396e85ef378f91976e91c0ee5a74702afa4274c6aaa1a5a"
 
 [[tasks]]
 name = "wandr/freight-ai-vendors"
-digest = "sha256:3add01aa803e9c4225b949ed3cd041a6b9e2259a9bedf618b4333bd73db5542c"
+digest = "sha256:6a37a2c8aab0f449377c3353b966d4e8be0d42c7667e34a150c3959519fc951c"
 
 [[tasks]]
 name = "wandr/french-environmental-credential-provenance"
-digest = "sha256:aa18c6cf4f062ef0a3ea43ba8e29265c611bb681ab35ca58c8ec27d05746222a"
+digest = "sha256:89fb799eb9c8d07b72133ad5240f616589a41a694d814c49abf74353a00d96c4"
 
 [[tasks]]
 name = "wandr/ftse-private-roles"
-digest = "sha256:77cfee10069997986041d2656bd703c777db88f1689aa45de4418627fe2ccbda"
+digest = "sha256:9f69ad8b98c5b11db976c7496f6dc102b14821a5ee3bda941d5924b4d3f09238"
 
 [[tasks]]
 name = "wandr/fund-lifecycle-solutions"
-digest = "sha256:c772cc71696bab37a84da429361a6853103624304f2f9ceba31314a2e60ec623"
+digest = "sha256:f5e7f24054dcbf750d9d901fb11f85a258206153d0e8b6733b12a93e06a4f637"
 
 [[tasks]]
 name = "wandr/fund-vehicles"
-digest = "sha256:18db2e97a40b1b4f87736b51278e295b925ff8ba3ef186bec3d08df1c03ade3d"
+digest = "sha256:6a2112f00b58443e161443447f407729d082a407363b1f177f1f6291078f4656"
 
 [[tasks]]
 name = "wandr/furniture-maker-object-attributions"
-digest = "sha256:b9f2d694c519aab7f17fd1aa65e642506fe068efbebb22b45177f19459c93ab3"
+digest = "sha256:1e86318e26b47f3d95cb865253ba8e7231df37c82a52959c56277910058de590"
 
 [[tasks]]
 name = "wandr/g20-top-institutions"
-digest = "sha256:576a32e492db810cb0ff3d0d14c09f0f742067dab2be91d7eb001deb713c8d58"
+digest = "sha256:f89d58c3209ac846d7e4375348f1551cf75280c033d477799118cae3f56d83c5"
 
 [[tasks]]
 name = "wandr/game-meat-exporter-provenance"
-digest = "sha256:91caa002cd1b52050a03b152b8a853ede38dabe6d06c3a90eb8bd23d99342618"
+digest = "sha256:dac1d0b92be92f98d6e1f29e728084abdb046905b279623fdb2354ba9d03cd09"
 
 [[tasks]]
 name = "wandr/generation-transactions"
-digest = "sha256:28952bb519bab0ef9fe34870d7c5450e4b5be79270d1d93a658b06c23d5ea92d"
+digest = "sha256:da1041d8de1c8a9dcabeb4ed228b8a57ae5ed044edad2e9f0b3a5de371960ed6"
 
 [[tasks]]
 name = "wandr/georgia-open-construction-notices"
-digest = "sha256:40871ed998ddaffcab60a5fb553ef8cea4b81c90c83c0c8210e706e12cae2690"
+digest = "sha256:e8b11175f6f45af23db38f10b7fb946c9c28756e96b9591d7668787f6645eb74"
 
 [[tasks]]
 name = "wandr/german-medtech-services"
-digest = "sha256:4ffbd347c2ec46b398392db8dc52b21644364c2183a7504465cc7b2b82b62b33"
+digest = "sha256:6e2fc60ef2eb9513afe1dd2600f99a00258900aebb9f0a848d0c5b642a37b56d"
 
 [[tasks]]
 name = "wandr/germany-industrial-project-source-evidence"
-digest = "sha256:99f141aeb81af45c648b3f2a9f7de8dbfc76f86a5a969505a0afc763c9b1c461"
+digest = "sha256:92f0a5b25dd82ee4ff173e9cc172d88aa1174f375768137f23c67814ebfdb05b"
 
 [[tasks]]
 name = "wandr/ghana-beverage-manufacturer-firmographics"
-digest = "sha256:4249773b24c3d14cb558b257b07ed57e4b3967df1eb2b0e525b8380afb64e82e"
+digest = "sha256:677ce648bb11cebd76d3490d7b247fea3510df8d3ed4310040340d849a305ba3"
 
 [[tasks]]
 name = "wandr/global-solar-pv-component-manufacturers"
-digest = "sha256:c99ffba3d47cb595f833a004989625371f7d4d5d09e11cfd4df5de9a4a1163f8"
+digest = "sha256:3f26cbcc53f34e92fca1a7d8f9311c600d04b617fab6840ab5fa2c327c61e7ed"
 
 [[tasks]]
 name = "wandr/good-standing-certificates"
-digest = "sha256:d49475f67bd77fe0ab4687d5157942b5347b37797a5afc3e59a5872fb2874980"
+digest = "sha256:2d33ec3c55bc5e8043e71eedefc96c718e38c7060b28eff5b5165272ee9a8958"
 
 [[tasks]]
 name = "wandr/gpu-benchmarks"
-digest = "sha256:faa5eb0e0033db390a7a6c523ba406b89d9505dc76975ffd5827ce555badd2b5"
+digest = "sha256:2d6b7c6088423105544eae5db16272a67177d22b525e6b7109a68da5271e7583"
 
 [[tasks]]
 name = "wandr/greece-bike-share-procurement-events"
-digest = "sha256:70ecfda83a702e71fe5a8bc1d36635cfd5c42f1b4d83c039a022c61115b548df"
+digest = "sha256:a7e0f26f3c5fdf9e103c6070a4ed74e08f5bbf9be2d3cd22b508139161a11714"
 
 [[tasks]]
 name = "wandr/greece-ready-koufomata"
-digest = "sha256:0c22786acc96e925704ee90db3e6d240a1ae5eb050b6aa9891d663fa5b591c06"
+digest = "sha256:1bbe34f0cb9eb83e628e63ed5b2920207ab7e1bd648a2eea4d687c5d1765c49c"
 
 [[tasks]]
 name = "wandr/grid-deployment-award-provenance"
-digest = "sha256:14634ec7d34c3be90bb7e201f7c4cabb6cb93201057bccf44c465c9426371c77"
+digest = "sha256:bd189d5d863c6d7ebb0f3b13e310280f2845bdac899bdb0962ddf4a091972c75"
 
 [[tasks]]
 name = "wandr/growth-equity-portfolio-roles"
-digest = "sha256:0c8b38ff1478b036459d0f25d316473e3ee24c18cae0ef6ae3a519db9a6c1a47"
+digest = "sha256:efd7b4db952f778f3fa1f01d20c9ce5730a535b00778de0d06446814a090657c"
 
 [[tasks]]
 name = "wandr/gta-dental-clinic-site-selection"
-digest = "sha256:a7b531593066acdd7f7fd9a0cc04b57a56af4e998db9bc53d90e4090061d3038"
+digest = "sha256:dd9a50c7a8e812434c93132129d5d282824e73665b676df47bf9fdeef215b245"
 
 [[tasks]]
 name = "wandr/gta-recycling-facility-material-evidence-atlas"
-digest = "sha256:8f451e378985f03af7cd89e5721c7ee6df7d546bdcae98e0976839621094a1ce"
+digest = "sha256:446c357587b37f91e387f46ab03e2574a4e2b1ab1d397b46f8479e439d982d14"
 
 [[tasks]]
 name = "wandr/handheld-game-benchmarks"
-digest = "sha256:25867d1a4c274e0490edce41e98ce3ade04c68ec963690ad2cf38388ba85caf1"
+digest = "sha256:9e6d2a33dc3632fb49d010e8b7a68dfc03eeb6d39e532f57a01d81498e9a4c57"
 
 [[tasks]]
 name = "wandr/hbcu-proxy-directors"
-digest = "sha256:ce1b65ddbea7c434f6175b98d8ff1da7b42a134f360c031bf41e439ba1352fbc"
+digest = "sha256:6f11f46097cf47ce08c20c350ab974d6f6ab74047a1eb6dbab5a28f34b0c7cda"
 
 [[tasks]]
 name = "wandr/hcmc-sugarcane-providers"
-digest = "sha256:c90639e681436ce67c24dcbf19aa2be8363a9a5298ed457fb8372d6ea6caba48"
+digest = "sha256:af80f28ef097b57ed8de49ea7546c1ea5548fc13f908446e74a38107a3b714c9"
 
 [[tasks]]
 name = "wandr/hdd-fiber-contractors"
-digest = "sha256:2b242ce6d8096c44377e1a7186ab559b9bcf1e1a9f4e058e6818a4a6076e7e84"
+digest = "sha256:4a79889dcbf463f63a8f4a46caf356d87c15767c4c33879b212a8b2d055a907a"
 
 [[tasks]]
 name = "wandr/healthcare-edi-api-developer-capability-evidence"
-digest = "sha256:e015893867a9244351dc56b5a32914ad0acbe686fe1a791ef6954d6fd692a7d8"
+digest = "sha256:89841c58a192161ca5a7cacda61315245c284c8fd6786811778656f4a0c22d78"
 
 [[tasks]]
 name = "wandr/healthy-building-firms"
-digest = "sha256:aa554f9e3eea3f9a221c8cd161be82a9b6eaaf01ae54d5f71aff64f70fb1f83c"
+digest = "sha256:5274498f6a92dacb1f1371b3b277ee9fc1081d6a23fb439984640a81e43de06c"
 
 [[tasks]]
 name = "wandr/hearth-accessory-docs"
-digest = "sha256:a65873ae26ce711b43b58db8390751609a04ff0c56154ccc2129553cdfc85399"
+digest = "sha256:6dd4757d703e33f4fd314234514b656e2c57f1d7ccb3fd43ecb418444a90c23a"
 
 [[tasks]]
 name = "wandr/helmet-procurement-records"
-digest = "sha256:0ea220ebe45685bd786af786041100c5257acb5b9868a137b182ab3a95581e82"
+digest = "sha256:6af2b4cc289b4343e0157535b333f4345ae17e9bcb90873245aac46d09c6b488"
 
 [[tasks]]
 name = "wandr/heritage-railways"
-digest = "sha256:67d5bae9baa36a3a37e72a458730413479e61335acbb98cf132e66e085e39eab"
+digest = "sha256:470fa039811d59983d305ce509b78a08b5a4208f89afa984e7c2204c26621e96"
 
 [[tasks]]
 name = "wandr/high-voltage-grid-equipment"
-digest = "sha256:5554ba1cc2caeafbc3460a91a5156d87694f0f45e2017e2870bbe832265115be"
+digest = "sha256:83f0a30abb0e10b01c739da4b20c84eee50b9bb5f8c86d28e10af85ba900d90b"
 
 [[tasks]]
 name = "wandr/hk-international-schools"
-digest = "sha256:99677c6295c4dc3cc6b436d88e18d2b11b3ce4c0a610d21bd92144228ac27ca0"
+digest = "sha256:452d6f2a37b66eb539a8d0c72cc26b515e50b2feebcb343e3970395d081951a5"
 
 [[tasks]]
 name = "wandr/hkex-ai-disclosures"
-digest = "sha256:7199e19ee381212f4b9c33945629cefd8df4e5d04a5ececb409d0875ea779403"
+digest = "sha256:194e8dd878382f1b375d233830110c03a907326f9644e0e347ab85e269465bbf"
 
 [[tasks]]
 name = "wandr/hkex-ipo-pipeline-market-map"
-digest = "sha256:522e1b5b36916eda394ad7201650a4fc774f704d6b11b62fcda9cbc55c2141b9"
+digest = "sha256:ae550e99ad7db626d07da74247bc4a163ce33f8993264fdd1fe4764475ca9f30"
 
 [[tasks]]
 name = "wandr/hmgma-suppliers"
-digest = "sha256:bf78112ee56a651011c4297015f307d855cd68df40f27c90e00a376728eb0eb9"
+digest = "sha256:81dc2a6a6c6703289567cbaa313cb496b53b5e1908fa913ba9887fa5f0a3bac9"
 
 [[tasks]]
 name = "wandr/home-depot-supplier-links"
-digest = "sha256:4804b472239d8d52bca766f931c69f8fe8e33073bbdd2a81303d2498e8b81654"
+digest = "sha256:17e4d27e7ed866a35dd118f15e8869944a73301d86193d3c714e783ab8466901"
 
 [[tasks]]
 name = "wandr/hospital-at-home-programs"
-digest = "sha256:1e0d8536faa71af7b6cef2f9962362c9cba6e51a1471fc0b4a43c700a74da3f4"
+digest = "sha256:77d81bc84bc588db272491c8da141501602cb00c3b194c62f43ec02188a3eed4"
 
 [[tasks]]
 name = "wandr/housing-funding-awards"
-digest = "sha256:1cbb9b06db7910354ae9b5f62a451cee3aec384873ce4c3de6c99c4d48df2054"
+digest = "sha256:d77805dd02fac1ac78f9c270da04aa15e4b655d20ded237ff212a188abefd52b"
 
 [[tasks]]
 name = "wandr/humanoid-fiber-tendon-patents"
-digest = "sha256:8b6752d76cee69a3fe3700c24f0d9319c50c267391fe06731d5231ebe8e7c05d"
+digest = "sha256:ffbbdd8369a2a892ef36d0bd824404e1520c3000067467fdfc53ce44aaa9d81f"
 
 [[tasks]]
 name = "wandr/independent-pharmacy-ai-vendor-solution-evidence"
-digest = "sha256:b29ab362ca52900983eef768b5fc8dba094c480eae47bf348e0a3a8d8c4f9164"
+digest = "sha256:9285a1efdf3afd29a7f6612994c6384b1935313dda1a39ada55f6cc17f882b11"
 
 [[tasks]]
 name = "wandr/independent-sponsor-capital-criteria"
-digest = "sha256:f8ea2c3066ad8cd3329032bed9007fc460e5784309d0ce4e55170b451dd6d849"
+digest = "sha256:4b7323fdc1f87ace5ba23f965128a1043803d2c559b05b3655a72df883ddc745"
 
 [[tasks]]
 name = "wandr/india-cloud-telephony-provider-public-capability-source-table"
-digest = "sha256:2a9c52fcb1da0f2f4907d277949fee5ea9ca1d4614cf021a5274f341ca0987f6"
+digest = "sha256:c3850a50ac36e5a667c8f175ff4e948db7dd19170f32377f770034cfbdb2eb35"
 
 [[tasks]]
 name = "wandr/india-marketplace-seller-terms"
-digest = "sha256:526ddf0085af412cc28dc662820a0d0cfc8ebfc1c0a100d336fe94b545115beb"
+digest = "sha256:45ec0a350e07e5f0f9c6be40dc511572c47155edf2e00b8a17d306bf3c1f4d84"
 
 [[tasks]]
 name = "wandr/indie-bookstore-imprints"
-digest = "sha256:76a27e8791d16325c56bd855f1789ffee593f26f3b6978aab9616e0ea6a60c00"
+digest = "sha256:e96fc77424ad0f2af3db64a53a4636a0466ed6a1f95162c672c1d010dc25148c"
 
 [[tasks]]
 name = "wandr/industrial-air-controls"
-digest = "sha256:3dbfc6a617999cc45e44fcabef52247e4711bb6e2f1d92179d67e35ea8236338"
+digest = "sha256:408e549074bcca5fbef01d35b63c5052d49b901609cfe0f2c23e9073b8775995"
 
 [[tasks]]
 name = "wandr/industrial-automation-public-presence-evidence"
-digest = "sha256:da7e3bb81fa9bd6156401fb4a079bc94ae871686f3cd005008ac455b1c645aaa"
+digest = "sha256:4b9c0727ca579a837acf4e51311fac2ae3d1a6af15abc29ca9a4e0c3d614816f"
 
 [[tasks]]
 name = "wandr/industrial-dc-chargers"
-digest = "sha256:ef9671f0bfb8640e53ab388c2e274b92121b482585f902bda04f80475110f975"
+digest = "sha256:13af837a89b556fc9e639d762c616cdb639e71c525d8eab0c1c108cdc3cbecae"
 
 [[tasks]]
 name = "wandr/industrial-gas-consumption-plants"
-digest = "sha256:6e9155e01f631c1d2c546aca82c909694dced4430827c0dee5a0ac562a1395cd"
+digest = "sha256:78564c231a51a9a4b2026c85e4f2cf6733456c7268ab0f9fc0910a44b335b007"
 
 [[tasks]]
 name = "wandr/industrial-parts-distributor-cage-award-traceability"
-digest = "sha256:7333018a93eb677120cb21935d1978348433a6ed25356be3894f35fb1a768659"
+digest = "sha256:d10a3aa09e8aab0d8eba5481288dd764dcd51266fb1063bed2ce6f53e9073588"
 
 [[tasks]]
 name = "wandr/industrial-tanks"
-digest = "sha256:90c291cd31bb754d3bc437994154278532ac81809ce751460d7b04579e140a3a"
+digest = "sha256:f636e4d51917d4d1c2b069f5ff74f5fe8146c9678ee0d0e43738d97a81201d42"
 
 [[tasks]]
 name = "wandr/infrastructure-sitework-bids"
-digest = "sha256:ebd0179a699e30d0048a24cff79a4cdd6faf562921e94377016b07c87eb9be0f"
+digest = "sha256:58ec4fab7033401dd3c12afce3fdf482950e89b3981eb9b42f06e6e89e590e09"
 
 [[tasks]]
 name = "wandr/intumescent-claim-provenance-atlas"
-digest = "sha256:96ba309f6a90862ef99bcce7942e802d449cf6586c391403d97d09fa192fb1a2"
+digest = "sha256:6dee6cfca6688835b649d7241957159b9b97e3b6650bb105e710a2b6b268c713"
 
 [[tasks]]
 name = "wandr/iraq-ethiopia-hatching-provenance"
-digest = "sha256:3c6e8b956444acf2ab1f0f97c6af43811eb3480f2a275793711d97ab1cae63dd"
+digest = "sha256:5ecbeaef5d3178aa2b70cdef8834e5b46374a15fdc04badafe245bd2f95b9f86"
 
 [[tasks]]
 name = "wandr/israeli-us-presence"
-digest = "sha256:43d8b5c30cb65f99da17a567b0c826a956b02009b13cbdc706a1aae2d89340cf"
+digest = "sha256:cbaad379dd4f6adcb5e90a2ddb7c1066a088cab84c5e5237593bd20fa24edd48"
 
 [[tasks]]
 name = "wandr/italian-dc-evidence"
-digest = "sha256:ab93f6a3f579a59f3ad3a5888db6a6504c71f4b01d9b3cd94427c95e30aaee30"
+digest = "sha256:cbf9e99056a212661cb26d728aa743145e85d180695e9917a27a95a4d07b4c0c"
 
 [[tasks]]
 name = "wandr/italpreziosi-relationships"
-digest = "sha256:711f7b7ad3ff524dbc178bcd6a4671a641d2e11f0dc6316cfaeb6bab3a29f844"
+digest = "sha256:120fdb28e0f1fea08791ae3d10eeb7f2d3ee54e0f2e5cbae1f06ff1b1a692bf4"
 
 [[tasks]]
 name = "wandr/japan-telephony-provider-capabilities"
-digest = "sha256:11c69a0f4c97486ebbb073f2f92970627475e20599171178a41984885c4b8182"
+digest = "sha256:db025cd9f2016e2f899813d8b26c7ddb875dbe390c69c81f915ca0772165d074"
 
 [[tasks]]
 name = "wandr/job-board-api-access"
-digest = "sha256:922ea14d1aa6261de4e5d7b98238ed0c43acc875546c03d134a5cfa1def9e6d5"
+digest = "sha256:3c23ec4816191ba8ea1e272ab8c91eee7b15b08f1d6f1cd59fd85fd22d0d8aee"
 
 [[tasks]]
 name = "wandr/jrct-registry-metadata"
-digest = "sha256:39db24ee076c86426cd4b312dc2037715e3fef75e0b367b71676c206844a4c07"
+digest = "sha256:6c0e77d7a806a383d8afa483566f8aaf99afe37115ba89e957412ea90f14f415"
 
 [[tasks]]
 name = "wandr/knowledge-product-metric-disclosure-evidence"
-digest = "sha256:6368a4818e51c7ec9c2150b978d668430eb5b293b549c898c8d74634c8b0561d"
+digest = "sha256:728e9048ca84485f9534c0f0ce8b053a1c7b072542d5ab5bdd37ea67182f057a"
 
 [[tasks]]
 name = "wandr/large-load-costs"
-digest = "sha256:dbcd229d7b9035b560ea216a91a01a496f4dd147e8709f15e5b141dae3d89fc4"
+digest = "sha256:3380162b24564ee53114aa3ca68c47ed8871b296b5010f9bbe08eaf066205974"
 
 [[tasks]]
 name = "wandr/last-mile-parcel-providers"
-digest = "sha256:c162cfc47022a0dce71e553800d170baea38ecf31162a910bb6c452cf6cbf697"
+digest = "sha256:88424b66417dc492e6bd25adbeb84280552477be1b9e8fb0abd1177717172110"
 
 [[tasks]]
 name = "wandr/latam-fare-payment-programs"
-digest = "sha256:10e8e33eb7cda83ec055829fc3f50effbaa8e96c47d6d2b75aa0f05c69d1a28f"
+digest = "sha256:57da0043785b00792d7ea6b06e202013b8dfd05491f89cf95b2291f85502f85b"
 
 [[tasks]]
 name = "wandr/latam-fiscal-workflows"
-digest = "sha256:23a8628bcf19d3828f9ce2e35c2d9a2dad744992eaaba5ee75a2be6b2d6b354c"
+digest = "sha256:c5091752daebcf8f4bb1f1fca807f549e7c98c43a6ce09a372b47c0a57468c4e"
 
 [[tasks]]
 name = "wandr/lawa-systems-governance"
-digest = "sha256:8957140420b77a631fcd99252d644fa554be74cc0c7a0951dd883a49c6c4ef65"
+digest = "sha256:ac01eb551f0f573f78ec2830dd8e79dbf4c4eaea55a7b5544ac3a674422de3c6"
 
 [[tasks]]
 name = "wandr/legal-ai-platform-claim-provenance"
-digest = "sha256:9bf96894915b365b7257149c9e577af51c3a80153b9792b1d5196b1ca626b4a5"
+digest = "sha256:cd2922068d1923fe137f505670cdf57962e0eaad5269e20504e9f130f60ec9a4"
 
 [[tasks]]
 name = "wandr/legal-ai-publications"
-digest = "sha256:c47a457b3b03ba5fc258b3d40caee6860a25acccacac20d6268e8c23cc0d4ee1"
+digest = "sha256:698f6e1ec3b2ddf3bff74f5a8303fb270edec08a6ef855f8bf58da190b514eb3"
 
 [[tasks]]
 name = "wandr/legal-crm-role-sources"
-digest = "sha256:0e9742e64b627339fcb61ce2d1b6959826ad2b9b502d63bbff2ab30c7a4b2c91"
+digest = "sha256:a593d233d1be3206db70c19ee284f7c18e1124a7ecaf7c8dc53feb8f249305b5"
 
 [[tasks]]
 name = "wandr/lenels2-milestone-integration-evidence"
-digest = "sha256:b4314d581efe13ea3b96dca92a760e6df763de0acca91be910eda1b41d90d824"
+digest = "sha256:ecf3063838ca2a1eedb065dbdaf41e3b267a303b359fb6c15fd0766740310b59"
 
 [[tasks]]
 name = "wandr/lentropiste-retail-provenance"
-digest = "sha256:8c5d4a857be46dd2a2658e4b561c1dcf4c4b058a0902e785aea5e2d83b48e5a3"
+digest = "sha256:0d4bc3f3f66ba33a50100deeb9a2b551c3a93d156cbf8d6f3c38820ac5cfbf30"
 
 [[tasks]]
 name = "wandr/llm-presence"
-digest = "sha256:53bf461aeccac32c84f76234e0249c698770694878403b583f9b53d89a072370"
+digest = "sha256:91e859d58aaa32e8c1f1c30b9ae9cd49af55844ba0f7b23ecf9b76b7c01ee062"
 
 [[tasks]]
 name = "wandr/llmops-provenance"
-digest = "sha256:045c3370251c2e27cd277edb2a827e58f77427766dffa1a634726d32133c1f29"
+digest = "sha256:7825edbdf5f73434e226ff92fce2d2cebd65f5b7090300ff24be1188854543f1"
 
 [[tasks]]
 name = "wandr/local-ai-offers"
-digest = "sha256:b4a132227bbb1b4c409ff679e8d832a5dd26d7de26662557e630ff03ba7f0760"
+digest = "sha256:d69a4e4a958670a9d359b627b41c48b813a176a406f020f4c00939d469c5a53b"
 
 [[tasks]]
 name = "wandr/local-search-integrity"
-digest = "sha256:7037cb9586163d5b1690e2701c329acf6db93456278cb412fdc9aaa4a68af32e"
+digest = "sha256:d0fb29c80046241a6dcc471908debfd4775c8ffb837fe3e1feafad6f0f58585c"
 
 [[tasks]]
 name = "wandr/local-service-platform-adoption"
-digest = "sha256:6082f551ad21a60327ca36bd428c6b8a535d960a925dd42b04847c9c7c578e07"
+digest = "sha256:d1b0c15bbddab45cf181120ee425d22cd4f490b4bef2dc4c41ac540c6c5402c3"
 
 [[tasks]]
 name = "wandr/logistics-software-use"
-digest = "sha256:efdd2bd1fbf24237299e357d615744dcaab41f586f252c93dca8760d5366c93f"
+digest = "sha256:dcc9391a656dec945987c69f8022a91d32233d09c84274bf2f0cd5a65c41e842"
 
 [[tasks]]
 name = "wandr/london-maritime-company-operator-fleet"
-digest = "sha256:f00d10210393c4dc024287953f9eecb782d55108fc15da99f6027c53fcfffe1b"
+digest = "sha256:562daa7e845fee713a0163d314125a07a1ef3eb1c6f7bbfc18919b0ffa6f9873"
 
 [[tasks]]
 name = "wandr/lossless-compression-entity-provenance"
-digest = "sha256:8e6d124740961d09096e43e158b9bc57952ef0a1b89d4f3e1c02e77c54c3c050"
+digest = "sha256:69e00e2b5e61d986980a4217939b3fd2137fade4740b5b2394f91470e536a6d8"
 
 [[tasks]]
 name = "wandr/lot-sales"
-digest = "sha256:6c8e3414b7d3ed4062098f70534ffdcaa7cec800c7982f6bc6847929a9e063fc"
+digest = "sha256:f45c04a8ef0c8fcb2fd065c1ec8fd68a8e534c484b95eab951c33f8c75b0458e"
 
 [[tasks]]
 name = "wandr/low-code-workflow-company-public-source-locator-table"
-digest = "sha256:6babc060f6af0f8e6e28deeeb41d424482436214955a911bec73903d304689de"
+digest = "sha256:7f05e0356ccb1381f772c8b0f037667cba3a312f210d2fa353ce7d2bee76e32e"
 
 [[tasks]]
 name = "wandr/lsv-product-evidence"
-digest = "sha256:b57197c56e5b720ee6e1a40214f73f8a905ac5ba13c0744fed54ba2f602d2b7d"
+digest = "sha256:339c3799d55451c204dde63d8b0c941b681972665cad2854df39b431bfe75bbb"
 
 [[tasks]]
 name = "wandr/luxury-constructs"
-digest = "sha256:780c8d3418359cda6a620d4e47e8662f4c3c7b01d962379ffa55ce741d17e510"
+digest = "sha256:4a190b0858dbcc104dfc1be48c0a416a7b4e87db84cffd08aa86cd124b377784"
 
 [[tasks]]
 name = "wandr/macos-privilege-elevation-controls"
-digest = "sha256:6233cd991e502ca8ebe74a30af3e9ac7f105977946d6566eaa039f2e1a6f14b1"
+digest = "sha256:d4b0f8f0229b6296b5918c60a02d437d0b663c55e638070d9f202b96c9d4df9e"
 
 [[tasks]]
 name = "wandr/maritime-casualty-reports"
-digest = "sha256:36d00aacfa97481abb4bdcaa53d7f35533316419d2abcbc43d2903fc7ced4d6f"
+digest = "sha256:6a690cf8933c17e177e31c4530241f621d52e8b5fb95495e8777c3dfabd53c45"
 
 [[tasks]]
 name = "wandr/maritime-casualty-reports-relaxed"
-digest = "sha256:b7f22c9da26060575865b2069433c9c9d2de742aca6536c94d39b682770f782a"
+digest = "sha256:dd12d36b00c98c5361e1f03ee0f563270d6b8a4a4c0abdbfc79005f713f0bdc6"
 
 [[tasks]]
 name = "wandr/maritime-port-shore-power-deployments"
-digest = "sha256:f002115436b17e1a5a6061145233bc87b03bae8df07b1413b899d3212872f6b5"
+digest = "sha256:68cdfc7bd2bb3e7bece9948f9eab024bdf6b2d4fff7dff102576c78c6aed33c7"
 
 [[tasks]]
 name = "wandr/market-access-datasets"
-digest = "sha256:178d2c0c75399d28b0e1d496822f1fb5f272223ee1cfe3f1fd8c283127da9bce"
+digest = "sha256:9a4815a65ab9b0cd8ce566a42f7ae5d94052ad59584c067d5ccfd191bf12a77d"
 
 [[tasks]]
 name = "wandr/massachusetts-zoning-changes"
-digest = "sha256:60ad5d7b1a2840b334c78e829c02a7497dacc9953c16f2a5bb150bd8e3a4bc6a"
+digest = "sha256:896a9e24e7c393d087159fb5c548a13ace064c9fab2f75bd2cb423e0a2a93f44"
 
 [[tasks]]
 name = "wandr/math-conjectures-resolved"
-digest = "sha256:48631eb9b06872d5d97bf7226824d36a0b9e74ea7d85a29013f3f72571042784"
+digest = "sha256:88afbeda1b21cf8a19e0712ea125142f32e3cfc0880d95fab4e4e47f1131aa46"
 
 [[tasks]]
 name = "wandr/mdb-cross-debarment-provenance"
-digest = "sha256:1347d308619bb28929fd6abca6f20db02980ccfc0ea10210682646dc957b4a44"
+digest = "sha256:de375cc41b94b7dce85cf74c38ddd3a8b99d639b12c8cc14424bcf4a13187689"
 
 [[tasks]]
 name = "wandr/media-indicator-lineage"
-digest = "sha256:2ba7f21e1e5ebb3d64f050c69ad1504bf5bcc431ba740f3710f80f969555f0a1"
+digest = "sha256:7851e8d9b4b99782445890e58d3d2779449abcc9a800689b127d87ecab89e891"
 
 [[tasks]]
 name = "wandr/medica-2026-western-europe-exhibitor-evidence"
-digest = "sha256:98cfad7ba542a206de43650e29fe679ba6cb74c15930195f0b463fb56db42949"
+digest = "sha256:8167cdd338ae2a10f9d5e83e1faad49348258db53960f9e33b42ec5863435ab3"
 
 [[tasks]]
 name = "wandr/member-portal-capabilities"
-digest = "sha256:63b0cd8a27e2c5fcb236d1c1a264c497d93ab253bebd02031196b37a79fe6f76"
+digest = "sha256:470b1aca0e4510425b6a68c912a127d51303db81dcd199346d8964d9a256f57a"
 
 [[tasks]]
 name = "wandr/merchant-bank-platform-incubation-thesis"
-digest = "sha256:5d15580c9e6c629627a0faf73bbc78b306e2eaf8d664e53e7b78fcc48c3e0a94"
+digest = "sha256:4903b280ec8e6748aeea96a7ccfc04936287d8b42f1ed2907d29a9184d243141"
 
 [[tasks]]
 name = "wandr/merchant-kyb-onboarding-source-provenance"
-digest = "sha256:1970fbef61331bece341ac13c7e779346de4348c8f1856a040b7e0c1552d400a"
+digest = "sha256:679e68960cab86d780ce7dae8c77c3aed29022e5aeb0c00424948a74a036d5a2"
 
 [[tasks]]
 name = "wandr/miami-dade-civil-judges"
-digest = "sha256:5c15bec4e543b0b4123f07a23ad6f93116de05c570d15c86489f872b43c8eb0e"
+digest = "sha256:24fc4705dac6635f07d06b2ec9875527cfc85d2f794a417c6a0ef5f7ec4fa05c"
 
 [[tasks]]
 name = "wandr/michelin-demotions"
-digest = "sha256:43dd38d20bdcaad117d89b3dd0fce2135ec2587797cfb2b0291a0706b0e10d82"
+digest = "sha256:53b89193f7fbcc18dfdbd55a43c716c42e141588fae92152b8db053d436a424f"
 
 [[tasks]]
 name = "wandr/microgrid-controller-deployments"
-digest = "sha256:601487e6d39a68541bcdc767dcbf4af6e3c60d41ea1067f53780caadf476a55a"
+digest = "sha256:f30615e677eccc9a94978b8ca73996d9f3c2decc325c060977b3774745c49eb4"
 
 [[tasks]]
 name = "wandr/mid-atlantic-data-center-service-provider-evidence"
-digest = "sha256:924623c9270b9777542cfef9a23f39dd6642a1d67e2426f247336210b063e2da"
+digest = "sha256:109e676ec650bd2430e0b3d5e39ece6b11ae5de863cb1ee9294e91c37187f076"
 
 [[tasks]]
 name = "wandr/mineral-partnership-events"
-digest = "sha256:59ddd616a8bf4604352053679ff64c26a47c1e7f2bd92e922ec96352fffe0a31"
+digest = "sha256:e7a6008174978167a8bad884d1d812b9f8d2e5064d364fb3ffe7b1f4ae775321"
 
 [[tasks]]
 name = "wandr/mineral-recycling-facilities"
-digest = "sha256:f038c096ca3ebb903145e9f1d80f2ebc66ee14c382df3e937befdeb7bd67b533"
+digest = "sha256:fef4c5a901011d1fd6da840d1455aa8227d30993ee61a7b0ad82c33f12a550a8"
 
 [[tasks]]
 name = "wandr/misquotation-instances"
-digest = "sha256:be7c843d50dd5c8d85b41b3199c4e05dbe78fc6ed5879d60644ece162a318c69"
+digest = "sha256:a9ad44498f51668075ac36676e615cc5d64dd6b4ff8051f87025cae16e7796c2"
 
 [[tasks]]
 name = "wandr/mn-environmental-health-agencies"
-digest = "sha256:ff6cf3b27b4d872b2c728a71cff844eca83b6d570e0c3b40d5be32918d817387"
+digest = "sha256:60e78c84409374f0ee63c52ff18ceb560b03bac2314904aa5297a23e8a6a1a34"
 
 [[tasks]]
 name = "wandr/mobile-provider-caps"
-digest = "sha256:11b8110414322460b3fdcd0d5d7245b24982a7acef2d33109313ca94b57d7ef5"
+digest = "sha256:2377753b0d027fe219137276ab1029f37a07d1408f7cdb5de98a89319d7c3745"
 
 [[tasks]]
 name = "wandr/montreal-metal-fabricators"
-digest = "sha256:7f32273b9678b4de2572279a9670d508fb13a5d4cd65288f1d16a84367bfebb7"
+digest = "sha256:67b37724b46508c5da3ad2cfb28d203b67b6c804723146993607df97e6e144e2"
 
 [[tasks]]
 name = "wandr/mortgage-calculator-surfaces"
-digest = "sha256:76f69bd80f2c5980cd35b1046e5c9f7fb59a5d7f49fe3ccddc3f67d53e7628a6"
+digest = "sha256:79ac00a26897f39d3631f8724de40a45467de561420fcc6a74ced3064d651fee"
 
 [[tasks]]
 name = "wandr/mozambique-districts"
-digest = "sha256:2396175625c4e0a6ecc09279f943c1af3ea22ee6295c9348d40cb3b457356c0a"
+digest = "sha256:a81980b02a289523c002204e663b81f0669ba30b6b1d25e93db3dfd5b2bb99f1"
 
 [[tasks]]
 name = "wandr/muscat-engineering-consultancies"
-digest = "sha256:7cbad8d5cc37b79df2bd4a8ee644d7b0509f165151ae2b1f011836422be6aa84"
+digest = "sha256:2065d3d62412af875d2aeaecf516f6cb6ed5d1669cfd30fa1d50dd927726d416"
 
 [[tasks]]
 name = "wandr/museum-repatriations"
-digest = "sha256:5f12633ebcfb4dd1c5bfc1ecbc7cc26e86617c020063cf5e8563ffd660fe9477"
+digest = "sha256:af6ec08bbfc421ba01615a04587408f1cf16fcf5adf5b07450aa20292ade4ad4"
 
 [[tasks]]
 name = "wandr/music-management-roster-source-cleanup-map"
-digest = "sha256:f0ba5e24d39bb427fae505149f958b86d4bb82c93602afb61103f189386676d3"
+digest = "sha256:77a3cd3ec308316c32c4d79fa1fe67871cd0b5a1b627c59e9a0c35fbec9f1986"
 
 [[tasks]]
 name = "wandr/music-publishing-admin-cwr-provider-public-capability-source-table"
-digest = "sha256:2651cef3ef03a6920d4f357ffc4c0e343501ff6725ee294f1d92a6d6757cdf02"
+digest = "sha256:fed0e6faf1f7eae22f10bd37fe7e937665c8d16c5b68c34552b852a8f9900790"
 
 [[tasks]]
 name = "wandr/musk-supplier-relationships"
-digest = "sha256:828757cb2c3ae2ddfb3abcc842b82b52116ec45957ef2af8b6b0c80eea590e07"
+digest = "sha256:9db33811876141aa6c90d5ae65ce415193c19870f742dfc35b4ddf1bc0af7ce0"
 
 [[tasks]]
 name = "wandr/neo-compensation"
-digest = "sha256:58bb5ef79e9cbc29f610dba99e4f0d7264d49804571bf5e4368d0926d0ebfc59"
+digest = "sha256:e3be8caf128287a24076f1a94d283b065bfa67962da114bedeb94a7ac5fd5b52"
 
 [[tasks]]
 name = "wandr/neurovascular-open-payments"
-digest = "sha256:ed4c87324c992cb8034cd90687bf3d4adb5ac0ff398b3e733720109fb5eb11c7"
+digest = "sha256:35667146b8dc04a2de1ac6ac2272f3d660e87c6d043fe34bd4a8d0d1c73bddf7"
 
 [[tasks]]
 name = "wandr/new-grad-rn-residencies"
-digest = "sha256:e0f4ee26bd88598b43a3543ab7895bd2b81a5ea30d7c2141bc8c8939ff3b7833"
+digest = "sha256:e5cdf7992535b7910fb2f59433415a4a85767aad27af0d7d9e5ad9cded248063"
 
 [[tasks]]
 name = "wandr/new-tech-company-emergences"
-digest = "sha256:689435c448143b16552697dbb41d71e4915fe2f7e86ae07467f01b0485d87a46"
+digest = "sha256:bfa7528d3f7f7f92730a7a35e673645ddf61ed7a584db887759ce6db4c76a148"
 
 [[tasks]]
 name = "wandr/nm-immigration-enforcement"
-digest = "sha256:27f027a9c29681920199f895cc5ac69d2e76aaef7aed43e2395f32bde8799d1f"
+digest = "sha256:dcf8d524654b587fcef67d58dac6cf8990320b8cfc7adde1bc34bf4837bed662"
 
 [[tasks]]
 name = "wandr/nonfinancial-public-company-insurance-intermediation"
-digest = "sha256:63e8eb8d957b1661afa0835b7f71ead8c4063deb234ecd912bb212ce922f11c5"
+digest = "sha256:49f691bd3829dbc302ec4c614d4fa3448ff3801244c9adf49829340f75934566"
 
 [[tasks]]
 name = "wandr/norway-agm-board-remuneration"
-digest = "sha256:13d6e504de34accfecbbc575baa100576e66aabd59cccd5e27744d43bb502176"
+digest = "sha256:12a43db51b6c273bce3c0d2a7a3a8946d2fcbd81378a0c61f8640b7b7873f988"
 
 [[tasks]]
 name = "wandr/npdes-cwa-records"
-digest = "sha256:f90b322bd15b5f28c96d2242e3276317d30afa8877e27953ef385537dc2b1e27"
+digest = "sha256:95eaba4a938cfd6078ceda3f8375c635d0653cbdd342e7f4ca42b684bb41f501"
 
 [[tasks]]
 name = "wandr/nsw-heavy-vehicle-access"
-digest = "sha256:55e30c297a716cf9eda57518b1baf1d565091cff1492127a532af697f6fcccb7"
+digest = "sha256:ff72e0562509bad8c987cfc83e3fb7aa51cf151b4d6d76a8c84603110f6ae58b"
 
 [[tasks]]
 name = "wandr/ntsb-marine-publication-state"
-digest = "sha256:80d13677b8e45c8886e9cab7cfa652bf10e7b25d7db535683305e5f8bb7571a8"
+digest = "sha256:e4f7c404474e09448c16f52ac0fa97585d4eea40a38a20abe80b46167d68e00a"
 
 [[tasks]]
 name = "wandr/nulogy-adjacent-capability-evidence"
-digest = "sha256:9c9929cc399256b4d6bac1682971b6f96a4dd9f4e00e290e8a6ed388c135984a"
+digest = "sha256:5d03752f41adb9a49dd2ea933e034ae5c82b7400ad9f8748ec9902c212064a27"
 
 [[tasks]]
 name = "wandr/nurse-pathway-programs"
-digest = "sha256:29b33f4dd6af166792269e6d5c0bb51cada53557a6dd4fa305426e69cc7400a5"
+digest = "sha256:5497bc6770f39b26eb2fc1a3d2b59047285d9a52ac5a1836b91a569afb61523e"
 
 [[tasks]]
 name = "wandr/nvidia-ai-infrastructure-attestation"
-digest = "sha256:85b23f5b24fdcfea27925bc5c121680ee2e6a45e3602728816fc3236f92001de"
+digest = "sha256:87ce69d2a9979d51d34a5e47d83e51824e7bbbfafb623e6d25b515f5cfb22f9f"
 
 [[tasks]]
 name = "wandr/ofcom-transfer-lineage"
-digest = "sha256:25a4c53293aa09e1f0d9645b83758325adfc2b264843dd97f554036e840b5fdf"
+digest = "sha256:ee3913151c432482364e96506d04ba32383296c15601a3d1194477f9ee701b90"
 
 [[tasks]]
 name = "wandr/offshore-wind-om"
-digest = "sha256:b309919b25dd23b7f90d5867697cb4d66bb418e3262ce36b38fda5bb737e15b6"
+digest = "sha256:aa0f2557f4b6f731e1c51315195b33eeba26befabed0a49cb85d995cd1672049"
 
 [[tasks]]
 name = "wandr/olympic-medal-revocations"
-digest = "sha256:e36977313df37db33623a86711831bae42a303e3a590782259f092ce558a597a"
+digest = "sha256:a8e7a88b9a0cefbc2dbd7654c3d011ea947ef3ce14c627182bfdcd24f99a5833"
 
 [[tasks]]
 name = "wandr/onboarding-gamification"
-digest = "sha256:5793fb806dfa3efedd3d77e242b0d7f6703574e168300a80195754cad5fd8f3c"
+digest = "sha256:ae82914df6802dd073e30b03f22f5c05736928433a0044a92f43b259b052dba2"
 
 [[tasks]]
 name = "wandr/online-houseplant-retailer-catalog"
-digest = "sha256:a8fe8172a5696c83dd275f6deeecbdb5b8b5448a6bbfccc6ff632867300db923"
+digest = "sha256:e759f6661f16aaf910cb5d09d0c05124e2b7b6c6ea0cd9d34d110cedd203f827"
 
 [[tasks]]
 name = "wandr/onsite-power-deployments"
-digest = "sha256:31d87dab3d3ffe66ba654096e6fdd23024165a4542f636fb4ba02cd03818fca8"
+digest = "sha256:e0175b0663889a0b423186542cb0611870a0e0c5941124ad544a80b0aa3b8220"
 
 [[tasks]]
 name = "wandr/open-source-firmware-service-providers"
-digest = "sha256:7b3ca2fefa17f25481530afed7ee6cd9e0bc7676945993491a4e51cc782f6c05"
+digest = "sha256:cbfc1d10543c9f435b9afa4140c908606a44126859e9cb0d9e7de9491e8ddd64"
 
 [[tasks]]
 name = "wandr/opto-stage-variant-provenance"
-digest = "sha256:b4fc5dd6e0c4deb2c88fa2dfa4a5a770267613454839ea790161f9693d093813"
+digest = "sha256:6387c19fddde2682e1aac0de842a2066e172854c60c959f3fb25baaa5d67f93f"
 
 [[tasks]]
 name = "wandr/packaging-change-provenance-atlas"
-digest = "sha256:5904ce112c1ceeffecca152838ad5730f8b732724412a2506c6c4a239e2e6962"
+digest = "sha256:6008d3e5061fa115af3935cd5ff3a702fa27b7492e34247159101ac910f9c5da"
 
 [[tasks]]
 name = "wandr/paper-retractions"
-digest = "sha256:b4e35e5c3a78ac868ea8aaf2f238291636b45df75178152cf24e7eeed7167477"
+digest = "sha256:25056f455d2d5086c1e7e514b1dc830f85e811e7785b3cbfbd6e6672bda9b73b"
 
 [[tasks]]
 name = "wandr/passive-speaker-specs"
-digest = "sha256:71be49051121a68b81f8707af141b1616d748f7e83025a4116563cc187ec02a5"
+digest = "sha256:6642e9528fb065bbad577822f3feb14ab95323a0578e0fd08a3a31f4ebf52172"
 
 [[tasks]]
 name = "wandr/payment-integrity-service-lines"
-digest = "sha256:4c31bc3597f0e5a6f6faeb1e9ac7370955449e47a74c7fc965d7d893c57bd7f4"
+digest = "sha256:b160339cb301b4d4e81ecbf482dfc5fc41344dad48d4cb876f29ecd5eb93953e"
 
 [[tasks]]
 name = "wandr/pbm-lobbying"
-digest = "sha256:8b91ef88d5a90c1b3ef3bc4a56fdb932649fcfbfc00a164e24b609f4d25a811c"
+digest = "sha256:41cbe895a37acd29d4553709ebcedbd4ebcabdc6b8c8e45530a9ced4760652ba"
 
 [[tasks]]
 name = "wandr/pdac-multiomics-registry"
-digest = "sha256:d59507d3f7243b5845c490ce7efda1c3a6bd34337b2f0311a57285d2bb6b881b"
+digest = "sha256:9e1a7c2306f0328102b6118323cbabd76b20248d32d71660281dc5738eb1c6d7"
 
 [[tasks]]
 name = "wandr/pediatric-philanthropy-disclosures"
-digest = "sha256:857115ae69ca8b3f0cd5e8c51b9dee59ce5012479216eed38073cccf4403d162"
+digest = "sha256:d162d3465083d8b59010edb694df06418bc8069dddbaff5d3027972653340b30"
 
 [[tasks]]
 name = "wandr/pgh-cle-tech-company-provenance"
-digest = "sha256:916c295207a805529e1875692490cd5a9837f3b8e2c3d70c2ac83ee5705238ea"
+digest = "sha256:756a0c0a7a4cbd3ceb3653abba2fc2de6dc8bf52c714c49ade13583fc9e8ca8b"
 
 [[tasks]]
 name = "wandr/pharma-former-rd-heads"
-digest = "sha256:ead53f411a4a220ecc395914677f3b03577ec63724298c5820769dd5a13d1b1c"
+digest = "sha256:8b32fd610347d234cf1f8ab656f95250bccbb0ca375e2024d52850b217aecc2e"
 
 [[tasks]]
 name = "wandr/phoenix-wastewater-rehab-market-share"
-digest = "sha256:c7c027e9ac03de24ed08efa688dccb44393ed8e27bc58eed0c9a54f43dbdcf90"
+digest = "sha256:2e80108252f463706c60f680d4052956d3891086e9d1c3cd7917e89876b1def8"
 
 [[tasks]]
 name = "wandr/photo-retail-event-workshops"
-digest = "sha256:11670eeb36c3aa6eefc147316eae8a95e22ef6f0abd1dca18294bdf15bfcd6f9"
+digest = "sha256:c65e346db651bbce3f8f77faea275792ed0eac93d023de8e1ebc386a5b676483"
 
 [[tasks]]
 name = "wandr/pitch-deck-providers"
-digest = "sha256:f8bd59cae9878d670587a650b8400027a616374c2453e4ce3bcf7d4c3d861753"
+digest = "sha256:10cce6a1134ab27ba117c9e34e2bfae3b76427f2bef803e495860b7a87535028"
 
 [[tasks]]
 name = "wandr/pls-ri-competitor-capability-provenance-atlas"
-digest = "sha256:635fe8778487bebb8f03c97b093b0523424c15152ed61d4d7abb912fb1d776b6"
+digest = "sha256:bef09474405b13b602d75dab414ae955e03f1e248a96eb0a3c4261167e1337a7"
 
 [[tasks]]
 name = "wandr/polish-energy-project-relationship-evidence"
-digest = "sha256:5ea33072cfd646a77e5d1dea40fe8348cae9e9b66b4ec3a8bd7a15dadfeb5cd9"
+digest = "sha256:6f475b40d2b45878d639182bb0de72d96eddcb7b449888352e969cb1cee2d7b8"
 
 [[tasks]]
 name = "wandr/portugal-municipalities"
-digest = "sha256:cc308e1ac76973de79253b7814cdc98a0385e24410a2de18d5b74951046e0387"
+digest = "sha256:198e5cb1f58cdfddad5559c36f17d897992a8334ba8d2fb9e83223ce69a6032f"
 
 [[tasks]]
 name = "wandr/portugal-parishes"
-digest = "sha256:886241139881128150500b4545b6cbb88953c555ee431c9944c5a70a15e306e1"
+digest = "sha256:e0e3c611daabe5cbb209523bcb91dd10ec57d84d04d631fdb879aec00a6d445c"
 
 [[tasks]]
 name = "wandr/poster-printing-capabilities"
-digest = "sha256:22408a70eb6135b3f389131b42ee99528f8443938813ec65d9292ce5be26c7be"
+digest = "sha256:2fc34dda1b6cc430d3e1200566d10cebb69815907da007e1e473b6265d27fa11"
 
 [[tasks]]
 name = "wandr/powersports-finance-provenance"
-digest = "sha256:d2312298f43a1979e3b9138536cd162868256b12fa8c275c59552b7e67e079a6"
+digest = "sha256:0c8e4701a45d2d580a504a6f6bea2f5aed806fa1d23d0ff380e3e03dc836cce1"
 
 [[tasks]]
 name = "wandr/prd-packaging-suppliers"
-digest = "sha256:af7a0900b2a8690e343a09569375a7edec64e44f6e01b7347bb0dc97ef432dba"
+digest = "sha256:bdaa6b7b4a4736639b8964bbabd2b0da7da39398d2c81258ac7021499759e817"
 
 [[tasks]]
 name = "wandr/precast-decking-capability-provenance"
-digest = "sha256:856edc1d492bb18d05d8eb45e0c8129d164c9b059ef56c79c83a3a8d3f6bb8ab"
+digest = "sha256:5e2805375b35b8bbf4a8d99bf65cf2bffcc4a5df8f3bff9f378ebd8c255e9fb8"
 
 [[tasks]]
 name = "wandr/prize-contingency-insurance"
-digest = "sha256:67b147592090266cb64c92b88adeb0d6f4510e21277980da850f62dbc01db105"
+digest = "sha256:06c8aec6f85d56dbffec50fde4c53c368a444ad9633a6d2c8719e0eb7b9adb5a"
 
 [[tasks]]
 name = "wandr/probate-distributed-properties"
-digest = "sha256:e8e0e1f40971bc9d5ec9b3a6c22c704fcc46dbaf3c9390533ea558b6699b6c63"
+digest = "sha256:be44b4180801065f9e718f1d72ab5e9aae0c0bc887c7359d12860f61b8c7dc38"
 
 [[tasks]]
 name = "wandr/productivity-monitoring-product-capability-evidence"
-digest = "sha256:98e08d7fabf91510b3b7da41cb4d104dbec531bffde3cd7c74e65f4f31b79c3c"
+digest = "sha256:52e1373314d15ae5d553e91814b01da0eee9b297bccd20ea6ec53600fcc3b433"
 
 [[tasks]]
 name = "wandr/programmatic-publisher-ad-stack-signal-atlas"
-digest = "sha256:2cf13883a3507dad99d9574c4362aa70b1836490604070ed9de36dd36db34ef5"
+digest = "sha256:260308b21ab215760a995409257a7cc39c24488aa0b35f101c08829cc63be0ff"
 
 [[tasks]]
 name = "wandr/property-software-provenance"
-digest = "sha256:9fe54b1c98987fca8b934b72edf74f5fa7597de3cb3f8544f21b260879f75d75"
+digest = "sha256:a332946fb66cc43594e7ac06ae21f8bc8d6949e8915b7660e46bf78309f13f86"
 
 [[tasks]]
 name = "wandr/protein-cookie-labels"
-digest = "sha256:0ce5aac12d0d8af8fc1c23bbfbfff9a332555c3fc72b4c4419e18fc84c927c81"
+digest = "sha256:c7d46a4ac15c9b5dac0270b5c56b1fa44d33631d7e090c440ce55dcabaf12b53"
 
 [[tasks]]
 name = "wandr/public-company-data-asset-provenance"
-digest = "sha256:1675f6c561e2ef892ad13c2e43030a569f6020baccb67d66c9cb5c6767b9b782"
+digest = "sha256:5234a9f7e0a35e6f707b1f2ea4702290cbd0ed8061e1168dd2197adf32e452fe"
 
 [[tasks]]
 name = "wandr/pulsed-capacitor-claims"
-digest = "sha256:2e8f9f80fd490d35ba5b755cbf7bec23372add4a588b782a6a782cea62b90260"
+digest = "sha256:9271550d533182f15d86af05c9c1dce77cc2b526ff6ca971213edaa9ab3b89d9"
 
 [[tasks]]
 name = "wandr/pump-room-channels"
-digest = "sha256:af67f8cccd13b07c82e3f864aa235a2f8b1175bd06fa99ed2c53d784bac9cd8c"
+digest = "sha256:ec7095e7e28d94379f50d694bcfd7f6744f9e5021131ddeb7925026098187edb"
 
 [[tasks]]
 name = "wandr/quantum-photonics-suppliers"
-digest = "sha256:447a5c63e4b4e65f9747bc49e9809011f5cdf202d14a22108ba1ef4570fffc24"
+digest = "sha256:8344d0edd7e6ca47eb88daef403d435af7630ffe4ea254dcfaa6923f06677268"
 
 [[tasks]]
 name = "wandr/rcm-website-surfaces"
-digest = "sha256:e648ace9626dd3d979026e574d879e87980b672aceb93cfa6e7aaaa02a5a3e30"
+digest = "sha256:6a837e254d762b7b595f8766065243c39a579f8990716472929c9e74900389b4"
 
 [[tasks]]
 name = "wandr/reading-app-capability-provenance"
-digest = "sha256:3de826a3bd3ccb4b9cc1151b1798f31f300328c76677c957d51075b538e6f9d8"
+digest = "sha256:bb1bdbb538414143533632da6e0372f6fd2c1a7bbeb195dfb01e0da3c7e05d77"
 
 [[tasks]]
 name = "wandr/real-estate-feasibility-evidence"
-digest = "sha256:fb6372f3256df986cf6dad9b1bdf19324965e9a4ccc886087103b62fa6a11204"
+digest = "sha256:d47a9715f08c78cb41d3f4435d8eebadf7adf3c0628d836f38f6eaa2c98d11ba"
 
 [[tasks]]
 name = "wandr/recent-type-foundries"
-digest = "sha256:1c7f517cbac57e46d8769c5be844024069a35f0402818f9bd5ba74a2192686dc"
+digest = "sha256:979999e758bed910c264896a94042fc3ec5b7ab8b8bf3ae9a8908b1c0fcb5902"
 
 [[tasks]]
 name = "wandr/reddit-workflow-tool-capability-provenance-atlas"
-digest = "sha256:bf6fa2ff9c1765dbd22f7fdfb4543680bb0c822cdb31e90e499e253fcd392cf3"
+digest = "sha256:9401813e0f6688de0bd04cff87deaf012ce82d12d04d5b3db4250106fb221224"
 
 [[tasks]]
 name = "wandr/regulated-messaging-fees"
-digest = "sha256:3e0910cf2a4eceb0db63b80f78ee7819ac6bca210099b6393af3abec1aef9f74"
+digest = "sha256:e60c045413ce22f1c5e0d7d07d167e9d141dd95ca63b1f58d61e4ad05c96fa6c"
 
 [[tasks]]
 name = "wandr/religion-nonfiction-publisher-imprint-provenance"
-digest = "sha256:481bd25e097969230e95376c743b6e3f7b4d06d8b35e48e9543a891e3aea77a8"
+digest = "sha256:e3e96a0a43736690afadd430f47ae9d1390e5f7df0a644172c6c6f7d9c2be232"
 
 [[tasks]]
 name = "wandr/rental-property-bookkeeping-provider-evidence"
-digest = "sha256:f248046565eea1d82c3dc1aa1752069f6ab7488fc2d021401c85fe21d47674cb"
+digest = "sha256:35bc5a39cad47afae424fc1b6bc45a5bdfddd05e705d48553a09c77680b38df9"
 
 [[tasks]]
 name = "wandr/resilient-power-projects"
-digest = "sha256:a7017da97259f737bd63738d9154687a98dfe17f43632cb142edc3350cd35576"
+digest = "sha256:cc62fc082951cd06b493337960e7dc5dde78689843049a094a91d18129a7375d"
 
 [[tasks]]
 name = "wandr/resolved-prediction-markets"
-digest = "sha256:2080a9538c93fcda7c10ff7d15f28fcecda1c57dbd6bc8ed7b849d09448d6336"
+digest = "sha256:61e7706fa3f5c65787eb9be7201ba363c6cf07963bde82a2ecdcb9b343efb2fd"
 
 [[tasks]]
 name = "wandr/restaurant-ingredient-prices"
-digest = "sha256:91d0c7cf43097fb334ddeafaac0334c6db2af9001798a982f081f867d6b35e2e"
+digest = "sha256:7642c51eb3bd50a6bb6fabbdce90f999dbf01a07d49bb4918e83b8e0aec5ceb2"
 
 [[tasks]]
 name = "wandr/restaurant-matting-product-roles"
-digest = "sha256:64678af14b1735daa5a409c2494a335add61dfdc4c0550253930ddf3e2c5fb9d"
+digest = "sha256:2a68f41b66f0ed791fb04efcc7b86c77f41558e0ce730eaff27acbeafc9a2e32"
 
 [[tasks]]
 name = "wandr/restaurant-openings-nyc"
-digest = "sha256:e499d5b2dadb7150e707f1ad1993c044f1aa7b207c48c01fdce4fecfb268f38f"
+digest = "sha256:f324327f5142439b696e565287460551125257ed3f4b02a3626b76d225a1d017"
 
 [[tasks]]
 name = "wandr/restaurant-uniforms"
-digest = "sha256:737961d7c66f1f3cef22f1113769660e8c9778a4914c3baa2e126f4e96b942f4"
+digest = "sha256:1a6a4520e6841d752542c0cabe9d1b0b74b1cd93efc962ce1f5959bfacdbfdcd"
 
 [[tasks]]
 name = "wandr/restaurant-voice-ai-vendor-evidence-atlas"
-digest = "sha256:2dd6457ac85fdba5b6b9d57b5672fd0f1019fa574197657fa9c8692399e9df6e"
+digest = "sha256:a4ece9e3547ee9db72f881d254882bcf25443e55eb2b32929d8eb8932df9767a"
 
 [[tasks]]
 name = "wandr/restaurant365-customer-workflow-evidence"
-digest = "sha256:652861012e7e71627b0f866b199a095a977664602bbffaefe03cd117cac9ee04"
+digest = "sha256:5fff0a34c8c83fc52affe4f25711091c81fed4c97006f11eff26974437fafc38"
 
 [[tasks]]
 name = "wandr/restomod-builders"
-digest = "sha256:dccab89a82431f24e1892ddb3e928df16ccc985df90645c6a8e55a7a1fa521e2"
+digest = "sha256:8de56ca5f32ea8d55bf950be661ad796da8cd63fe52160597be65621651e1b8e"
 
 [[tasks]]
 name = "wandr/retracted-for-misconduct"
-digest = "sha256:ef3c2b2d9cf82cb4b17474fe20bd08e1254fea2221368973f1cfdebba0dadca4"
+digest = "sha256:5926cdae86c72250c08a65e84192c302b18e5d7af8e32450996596d77f98d734"
 
 [[tasks]]
 name = "wandr/ria-signals"
-digest = "sha256:2375d5543b8c7dc9bfe6f75b0fbd26eb73bc926710e9279437535b57d7f48594"
+digest = "sha256:cd6a7a4d60b6ddd3019531b87fd247fe964d7d61566ebbccc4e94e187db12b60"
 
 [[tasks]]
 name = "wandr/robot-offering-deployments"
-digest = "sha256:74c48f6cf73d9384567f924d067e7b228c662ec2829f62d4400661013510c1f2"
+digest = "sha256:d1fd0b4b9365311122a982fe43c2c65c676fa32a51fcafa74e74508eca8ad0dc"
 
 [[tasks]]
 name = "wandr/robot-vision-deployments"
-digest = "sha256:49dfec391f091a043675f5114c2310ff45923101606d76f113bb6425d6717f7e"
+digest = "sha256:ffdbc1fc73f41f295d5747f4eeb398552bb17f166dade29ae0d077323562c132"
 
 [[tasks]]
 name = "wandr/roof-estimator-deployments"
-digest = "sha256:8f978e93e1473708ba194526602e39de4e5e612a8a97d884d85d648cbf3923bb"
+digest = "sha256:e3db4438d6b2b976954ed37ca19afc54d91417e34b1cebbfe1537a8e3fc5c88c"
 
 [[tasks]]
 name = "wandr/rosemary-antioxidant-product-provenance"
-digest = "sha256:79923e831b4e6366bd4f2f2632e872057ef770665e3c85d9f6b3b09ca5ce7107"
+digest = "sha256:877ceb278795faf95fa495ef5a5136d19654df8d9c66b31ca5a628f93afc9253"
 
 [[tasks]]
 name = "wandr/russia-production-case-evidence"
-digest = "sha256:35dfe7c5ccce951af45064f57c5d8b9976126e63657d4d72a0252fe0e63275fc"
+digest = "sha256:8bc735e8c1fbd4f3f734e328dd441bb3d02e2b080e7768311f2369dca7b3d6e8"
 
 [[tasks]]
 name = "wandr/sa-bakery-supplier-provenance"
-digest = "sha256:2b9551ea0985c34c62f60e1a949b1959bb09927be63786871de5ff3afebfd910"
+digest = "sha256:7db025a4853b55a7dfc2db79d2bce1019a5bc0baf5c8d7d319a9e6a89b59177b"
 
 [[tasks]]
 name = "wandr/saas-customer-partnerships"
-digest = "sha256:25ee33286df37c92644ef190bcd7001b123753e66e7a3861146279ec00cfe928"
+digest = "sha256:e86aaaafcd11a7df1f56fff5df6c32f6565f2737930c835a379169834d6d3e48"
 
 [[tasks]]
 name = "wandr/sales-tax-economic-nexus"
-digest = "sha256:c7cc5f572ffef32f37f63dcfd6eb2c87ee8bc00054af28f0d589f8e32e2fe6b3"
+digest = "sha256:a999e7ed5bf2676e2b270f9f8c0567fc7ee5c51c4108900fcdc7c2cbe7875b43"
 
 [[tasks]]
 name = "wandr/sap-data-integration-capability-evidence"
-digest = "sha256:5efb7e5cc71383739ef9ff513f4a5fec5a2999108fbcbcbb1769a0a3df4c6b85"
+digest = "sha256:9e78b375e278d5de95dea2f39b70ccea06f0257500c45d5edef3be010d903e3d"
 
 [[tasks]]
 name = "wandr/satellite-d2d"
-digest = "sha256:7ba3b745321a9d3282757d9876f138ea2326e92507dc0ed955abf2b07f8eb672"
+digest = "sha256:a8877dd49ed4ae25ea6ac9fec7102375172ecf9c6ccaad2b9e0c40cad90deebc"
 
 [[tasks]]
 name = "wandr/saudi-bank-boards"
-digest = "sha256:76296896db0a5b399213935f2f8c9e0100b45f086ae09e2e8f73c587c69e03a5"
+digest = "sha256:3956bbe291a06db933d0b030d8e64cc4ee6957c9523d32485a8f94dd5916b665"
 
 [[tasks]]
 name = "wandr/sec-8k-material-events"
-digest = "sha256:101bb23a2cf5b0e061229ce8512606aad166920b203eb77ae269a33fb33ae0d1"
+digest = "sha256:325fa30038528d70c52146000c90e71f7049ff37bfb776e964c1159d2efb841e"
 
 [[tasks]]
 name = "wandr/sec-going-concern-filings"
-digest = "sha256:a7581340520a3c85639d8d878a3257453ee89d4c644d136e0a09f4b65202abc0"
+digest = "sha256:3775bdfc1ec564f3f8b29c3b344494f89e85954374330d56c599929f0e1ca34a"
 
 [[tasks]]
 name = "wandr/security-incident-disclosures"
-digest = "sha256:b1f2a1e72935211f2e7a4072b26a1844c5cc4efa8f766198e2a94e197137d2fd"
+digest = "sha256:e8cddfe6f025c17ca4daffea44e6cabc43705869978799febeb598367baf16c0"
 
 [[tasks]]
 name = "wandr/semiconductor-financial-deep-dive"
-digest = "sha256:e0a2f10706a44b8c69d56257841637c37fbf78fdfa99ed5cbfe3c54058b329ad"
+digest = "sha256:3d39aaf29ef507c49143ac5bd9eba16ecc45f3affa00a37ec6099d4fe0d75841"
 
 [[tasks]]
 name = "wandr/sff-book-creators"
-digest = "sha256:d1fb43f8ee49cf9d2b7c907051e2d9d897b50917544c8d9fb7879b1fdbbe2d23"
+digest = "sha256:64debf64e3393ab781154b4cc7abfb512380185d5053b672649ebd0be35a862c"
 
 [[tasks]]
 name = "wandr/siirt-hydropower"
-digest = "sha256:182e9b311f3fa7fb64e2b3bea650ddccffb859cf916e384034c9159a5bf9525e"
+digest = "sha256:9f800e1d36ca14f2758256f73919858df55300dd4a0fa3803be5c9a0f9f0c6e3"
 
 [[tasks]]
 name = "wandr/singapore-event-venues"
-digest = "sha256:f6f567b8bcf56e8aeb132e7550d0dba4f08f1577dbc45f8887931ec7809ef7fa"
+digest = "sha256:616f404fa249f32cab159a927e3729b2eff235a1a7a5744702a6a5dc9aeae450"
 
 [[tasks]]
 name = "wandr/singapore-expat-insurance-plans"
-digest = "sha256:21db496bb54bc0312b0837e69f2a7ea247c916179a6cd19c1a5dab76c55e92ec"
+digest = "sha256:c11f787322da25de77e948f9d7e24b2b10ee26c9174b9ba7603f2def0037f1fa"
 
 [[tasks]]
 name = "wandr/singapore-minimart-outlet-provenance"
-digest = "sha256:882dfde560aed5d8285b99c3d118e151aba2aa0f8debcbf938e3bf3e3526851f"
+digest = "sha256:368a4c75a45dbad06f6663e956bb4f450c20a84679bd4fd3522679395119a75d"
 
 [[tasks]]
 name = "wandr/sitecore-award-engagement-provenance"
-digest = "sha256:d142144fd900975f99f46440d9dc1c3925d5509ee3a592612ccaf9c0a1f98087"
+digest = "sha256:a7c7589d2167bac354de62c200891cf2e527003a7062592ceb505096795c496b"
 
 [[tasks]]
 name = "wandr/small-water-utilities-wi-mi-up"
-digest = "sha256:dd052b159a2b04f103fa19dc6266ee5468b4ecd984893dce1974df82a440f346"
+digest = "sha256:d74e035f7ac72c9110e9ecc946c2a4f7f0eb2152e437e16db3c2db2775b2a45f"
 
 [[tasks]]
 name = "wandr/smoke"
-digest = "sha256:41188596e09035cda2b8eb925f7cc3683963cfd8e4e6fbead5aa017dca94c149"
+digest = "sha256:99bcd5fc3663f6b4510300b66c888ca936ec5bdf1108f5e3af29096daa32787e"
 
 [[tasks]]
 name = "wandr/social-api-vendor-evidence"
-digest = "sha256:72e877f3854f5ff78e0d760a511cb59d5fa4a77d8c3e86dc0eddafb0823abb90"
+digest = "sha256:25adaf58958427a350f14fcb0078376f04be8160d9f89bf958e2cf9eb1e95895"
 
 [[tasks]]
 name = "wandr/software-kpis"
-digest = "sha256:b8a05d35717c904bd317d89eb3d11ce89ca1bd0c232893c771f258c68cb1c14d"
+digest = "sha256:d129ecb0ef9553e94e88fbbf731aa177571d1b420246b05f91ef888c92851f7c"
 
 [[tasks]]
 name = "wandr/solar-rri-providers"
-digest = "sha256:6bfcfe25c966c83b0aa15546757b46f897242aa4485753716e6a0bf4e54cf4ac"
+digest = "sha256:3464c39e5fb636dc92c017b32635f3cf7d178c23f98082b0d6c2e0f6a7e3f2d0"
 
 [[tasks]]
 name = "wandr/solar-storage-disclosures"
-digest = "sha256:6ff3ff6e7d22a127aa842de2919f009725eeed5d7cf12d7d516640863d8c192e"
+digest = "sha256:61464fe9b796e2188d998174facbf7925e12a72f7daa7d17e6685e59aeb972f9"
 
 [[tasks]]
 name = "wandr/solid-state-battery-patents"
-digest = "sha256:5c83a4b22786094d121cc718f82c8bb4e702b0ea13496baca4eaa80d4d589a58"
+digest = "sha256:54603ca5223439631eff95dbbb5d4a5564469e55d3e1a148f685609f5a763bbe"
 
 [[tasks]]
 name = "wandr/sony-label-artist-affiliations"
-digest = "sha256:64d26cd5013884ca04e1898d8af75ce097d6ac1b08d875d65714b868c3ac4ef2"
+digest = "sha256:6a5f6dc1ffb3b84aa6dea7f0d6fe7f3a22afc3e028af7b5354f1f110f1e47d83"
 
 [[tasks]]
 name = "wandr/south-africa-ict-integrators"
-digest = "sha256:afc171f6d66a801a132e34eb7b20bc43c57a8fe3cc49a54463770a8745f9b67d"
+digest = "sha256:1d1267dcbebeb3d7513ad76e7eadc86b6c18963d9488b1f71866e385e5bca369"
 
 [[tasks]]
 name = "wandr/southeast-asia-broadcast-media"
-digest = "sha256:afd703f2827e3d005f06348fd00003124a00bc553db19944350ff710ef701555"
+digest = "sha256:91f499dd5fac78e7a0150b1f292850468ad2fcf5e6d506f26d2c70b8d31891b8"
 
 [[tasks]]
 name = "wandr/southeast-geospatial-uav-lidar-service-evidence"
-digest = "sha256:3c4c75f62d7166eb2a203ceb18d5046c24d0937f0c280bebf59b74c2bb4b6976"
+digest = "sha256:46ea1036108e782f1036867d9d2e99d8fffce1652ed961ad3c9b5723f67c0509"
 
 [[tasks]]
 name = "wandr/southern-africa-helicopter-operators"
-digest = "sha256:4ea7a2df291ad638289162e55f22e07f594c3d3e6b20b1d1844a255bd114d472"
+digest = "sha256:ae15b1c58bd9511b52e71383485ba6a4593bfba0ccf21ca3c97fa5d6bf0e264d"
 
 [[tasks]]
 name = "wandr/space-competition-opportunity-matrix"
-digest = "sha256:019d271afc56a4852609c3f78157b5ad0565ef48a38fdd7c12486c2600de3dd9"
+digest = "sha256:7b1dca948bf6ed1974305761153ff22cf427a187d52f8a734046cc763c8be3f5"
 
 [[tasks]]
 name = "wandr/space-pv-suppliers"
-digest = "sha256:27c65a6903cbafbd384c2847a8a1f25ee29d31db372b55bedb3cca8a19d2a2eb"
+digest = "sha256:e6dc13b06e4a82fe6aeb6f1fe40a624fc6dd2ab2f1572ea3b474e2a77ab92d5c"
 
 [[tasks]]
 name = "wandr/specialty-hardwood-offering-provenance"
-digest = "sha256:6565c42737d0a0125659a7419d698eb960f69d1267468306bab4be86788ce081"
+digest = "sha256:f891f5000e96893397e286068939039cfa63aff741e9b61be1d74e3eb3929c0c"
 
 [[tasks]]
 name = "wandr/specialty-input-behavior-atlas"
-digest = "sha256:f8a4ce0243c3b2374d5ffa0a3a022dbe002aaf6493896ee26910fc6a5d20f08e"
+digest = "sha256:7a29d74cdf555ceaafc30dbd02ad59ee1cc95348b494a1e3e6dca4a59a2e20ce"
 
 [[tasks]]
 name = "wandr/spokane-kootenai-projects"
-digest = "sha256:7419f7c843d235ed7f9aabbf4ac51459f531ac1c28d66662e4fccb1c9b0784f1"
+digest = "sha256:ed02108b777b15f97e8d5870b1bff22a21b272a6ba5d6cc5bdd06da78cd6e584"
 
 [[tasks]]
 name = "wandr/starlink-eband-evidence"
-digest = "sha256:49cd3e9bcc3eb815de36161cc7a402799367c2f718a2b613325598a5c3372cab"
+digest = "sha256:81b0e613809ce868cea9d2f2582518d288155e614c0075f3eda5f582c82c7b98"
 
 [[tasks]]
 name = "wandr/startup-funding-party-provenance"
-digest = "sha256:0fdb364a95c379358142efecbc15220cec5ea473bcf0d334612160d2963b6b50"
+digest = "sha256:7a72f9b4059f7175270f055e1245cf18ab43e285ef83e4eb3693758582c829ba"
 
 [[tasks]]
 name = "wandr/startup-support-program-public-profile-evidence"
-digest = "sha256:e0e97c1bcfce97d15c091cc60481a2432dccbb2b1a8944ccfaedb5b6f4eff43c"
+digest = "sha256:f997a0dcfacc9c86a91bcd847bd11ae494d33859b439d46f3c5da79e475aa9e8"
 
 [[tasks]]
 name = "wandr/steel-service-providers"
-digest = "sha256:daf52da133061ad384be5973476341237a61718886cf8987f6294c7d8bf6aaa7"
+digest = "sha256:691b190ff71012331b4061890f32f795484cab7dcbc87c293f484d492b599254"
 
 [[tasks]]
 name = "wandr/steel-suppliers"
-digest = "sha256:a629796d69948115aa75dd4d4f6bf2ebc562e7a6640b8a5a8108113a6f463030"
+digest = "sha256:d6492309748aa5b251535694feaf62b086a85609c175b7d591609ea133394e0e"
 
 [[tasks]]
 name = "wandr/strategic-hiring-demand"
-digest = "sha256:ac47439d7028504273352bdfdbaaf7a985ee083aa268c4faa162daab5a08387a"
+digest = "sha256:8bb12520c8c94f1901332c1d798c96edeb154ac4fe0a9200a6d1d64424d5fa0d"
 
 [[tasks]]
 name = "wandr/student-logistics"
-digest = "sha256:93d949bb35700d6926bfccd5bae3244066665f9d43df7bc593aaf70e0ed26ae0"
+digest = "sha256:c160d53e8214af4fd76e6942ad039a6d5bfb01a7057e980e57fd37ad231f53a0"
 
 [[tasks]]
 name = "wandr/supply-chain-planning-vendors"
-digest = "sha256:3587cc0ccd4fa228d8bd64c1c06a2952ff90ec79235491b773d30d9b64ede223"
+digest = "sha256:05b03545dd999886658072046b9cd17438dcb36a07c582117482aaf69451ff9a"
 
 [[tasks]]
 name = "wandr/supply-shortage-claims"
-digest = "sha256:a4705fccc529d4798a8d1343e12d144bb48d2595e94c27290578649560765996"
+digest = "sha256:3e3582716133458aa6a91ddf23b2f454f0299eea07f35201c2eb8166ea7d81fe"
 
 [[tasks]]
 name = "wandr/swedish-invoice-finance"
-digest = "sha256:0d055decc65d69aea247b61dcb532b9f7d4752bc86ad1fe410fe45cb52f9e322"
+digest = "sha256:cb2e545bc27ee7eacdb74dd818257b054f9739c1832af65de492fa4d117fbcf2"
 
 [[tasks]]
 name = "wandr/taipei-car-detailing-shops"
-digest = "sha256:e72b4e1c52b2efa403161555b9eed69cd8e36e8e0b3454539cdc1138e711e3d3"
+digest = "sha256:b0440d2add93ced8fa7cab64afe4409299f12b1512b58c57e53bc7b4fded4f02"
 
 [[tasks]]
 name = "wandr/texas-headcounts"
-digest = "sha256:4047fb4965dc9087ea036110aae062c37c052d2e4285b855d6fef06e40453fed"
+digest = "sha256:069acf3acf1a3f7aa2d86664a9db8175894f6e9185ee97e697df2f59efe6fa4d"
 
 [[tasks]]
 name = "wandr/thailand-service-robot-channel-presence"
-digest = "sha256:f6b7642733bd93d1ed76dbdcda1986c5affbd7bff2d08a422faf52b798ac27ee"
+digest = "sha256:8192575d9a6bc0e46ad22d1d672c5b097cc102b1fb169176edd32ad880ffec48"
 
 [[tasks]]
 name = "wandr/thermal-area-suppliers"
-digest = "sha256:cd30bda20be21510d4e57b116011e0ebc46828e062f209dc2bcb9f9d0c81066e"
+digest = "sha256:cca4cf541b2cca8cbdf5ec7eaef4ffa999be93ebb237bf0c188608afd456acb8"
 
 [[tasks]]
 name = "wandr/tic-lab-accreditation-authority-records"
-digest = "sha256:aae70b5c4b386e539a2efdf5197f0ad70754ad386825e3d5de3f516746984bd9"
+digest = "sha256:722404a2f4bdc272b6a8d974156210cc642f397c45267dc0c1612462caa03ceb"
 
 [[tasks]]
 name = "wandr/tiktok-shop-partner-api-evidence"
-digest = "sha256:7db72e9a8d04939c00267f7abc54377f449150de9a3b65d73ed4fd9fa27700ea"
+digest = "sha256:5444e55ece241cc9817bb67a99b7546830b06d5ca8141dc068f43704f722b766"
 
 [[tasks]]
 name = "wandr/time-tracking-product-provenance"
-digest = "sha256:2dd8eff5b056603b06aea80b6a017072ef0b3490eda8e15e27306e8fc50c1b61"
+digest = "sha256:537594668154a3da672a370064112360f2170c15c527c6de95b47ce02f0e03aa"
 
 [[tasks]]
 name = "wandr/tn-colleges"
-digest = "sha256:662118ed6266d1d816475e301c3ebeb1fa658d4a6355d4d5405ce49b0f4fbb32"
+digest = "sha256:e1ae906af75c9b9ee1817a447dbaa660f89adf4b2c113cef1a7a4a090939074c"
 
 [[tasks]]
 name = "wandr/tn-kl-100-bed-hospitals"
-digest = "sha256:70b6c06fd079a22cc2ee2c59e194980876fa00dddf8d2ea85ce52711151b7c3a"
+digest = "sha256:ccaa87bbe3558d180f5665c6e6794e6d135389ecf1a4b6b0e96a21c3100deff1"
 
 [[tasks]]
 name = "wandr/trailer-component-supplier-provenance"
-digest = "sha256:6d81633c7e564444fac02e3e52e18c6f19418726cf9fed0b06bf7629a552eddf"
+digest = "sha256:363cea99211792738bc40b74779187a10b114b7fbe631ecb5bf9df8e7beb7529"
 
 [[tasks]]
 name = "wandr/transduction-orgs"
-digest = "sha256:3e35829bc1e3d918fd9bdb621095bcd49a84d7931bae50d5172b546043b30511"
+digest = "sha256:529dce32a807249c9ec9829844f33d9971734c81010655cf341589b8ad4ca3c1"
 
 [[tasks]]
 name = "wandr/transit-procurement-items"
-digest = "sha256:f0bc28683c4693f8a63ca1040f398dcda74639652617fbd060a578ccce2a1a12"
+digest = "sha256:010b803705d6ebf6238b137ef0e4d736ac890aa49dab9e47c42d6b75dbf62ca6"
 
 [[tasks]]
 name = "wandr/transparent-led-products"
-digest = "sha256:856db477ae1c80eaa1f028f77e686fce6bc417887258bee6cce818a03b42072c"
+digest = "sha256:ea143a21cbbe6e29f6b03443175f3d6da14b5d3a4dbde7f7d41362070f25d267"
 
 [[tasks]]
 name = "wandr/trinidad-security-product-channels"
-digest = "sha256:f27cafd4af5a4090c5a32fd310df75a5fb4f8cf6177b1495085aa76c5d012934"
+digest = "sha256:50c40468c56e009c5fbfd19e1ab672591dec78018a68c5c165393d5981e89ef1"
 
 [[tasks]]
 name = "wandr/uae-current-transformers"
-digest = "sha256:375dbc0b0274e0762615cb99122558afc1efa700fd7d69db62b4b923319adb0a"
+digest = "sha256:e14863af47700636711a5d186c29be4614244694b26792d721c9d1bbd477eda8"
 
 [[tasks]]
 name = "wandr/uconn-basketball-trading-cards"
-digest = "sha256:e3b9f734b37e5b4753718d7068d8b1c75995d3c2cf7ed7c66bd1be98aecf6665"
+digest = "sha256:76c919a1cb3ec3a03aacd40f45ed0d0f6275454183a00045b6751e679c2b8bc5"
 
 [[tasks]]
 name = "wandr/uk-b8-open-storage-site-scouting"
-digest = "sha256:c47dea1b4f486b880f503b7373ba086e4a599378acfca0e25ce9a1e8fecfd394"
+digest = "sha256:3e025fc8ace6d129778fdb9b7d5376d39c0ffa5f3278cbf2dc2c18e83b9a7d55"
 
 [[tasks]]
 name = "wandr/uk-farm-shop-retail-directory"
-digest = "sha256:57072ed54dae050630c77e050d07e17da7b131070fba37a8791b1a8f0af76bdf"
+digest = "sha256:66e83424619ede06bdce93cb58b1f6554653167b400d72ed81c318b81bbcfd86"
 
 [[tasks]]
 name = "wandr/uk-fca-regulated-adviser-profile-corroboration"
-digest = "sha256:8f9aaa026bc1e5ab9f5d1e89e8398844e0e94dfc774a1d7f37f116764a35f32b"
+digest = "sha256:1d92db5069acb7ad17117f642894baa569b136f38bd3edf4a2f81439d2b8fbe2"
 
 [[tasks]]
 name = "wandr/uk-flexible-packaging-manufacturer"
-digest = "sha256:d897ab0797474acbd1f42893596658da808cc4e1f1d9024fe82d19619d33688d"
+digest = "sha256:65a2de42cf8c68f99db93cb5b6d71cb0399befe6f7773b4e7eb83ef53dce1aa8"
 
 [[tasks]]
 name = "wandr/uk-foam-company-provenance"
-digest = "sha256:ba1728a09fd6afe7e4df1587798308aca6a69e3e498ea03bdf65e3af8a3a94da"
+digest = "sha256:99d169443a0041c1c492ac94876f581550ced4f2c3c1cf9496be1e84d71998c0"
 
 [[tasks]]
 name = "wandr/uk-fragrance-house-capability-atlas"
-digest = "sha256:83c6c73a1f0f6338e8531e87d6b682171f3caa3b9bd0e0ae8642abc61d82c38f"
+digest = "sha256:8eab44077fb93cfded11b7867525ca1f3512b793f48c96e5a10ddcbf77c538e9"
 
 [[tasks]]
 name = "wandr/uk-leisure-projects"
-digest = "sha256:d72ab3a1dc98b9fb5a9ebda60f880affc412753376ed97d4a0c919d728846707"
+digest = "sha256:1ed8d74c95f87fd9ec4ef4f8d222a997e2291b944cfa0091e03989f3e0df4cc7"
 
 [[tasks]]
 name = "wandr/uk-property-feeds"
-digest = "sha256:6840e79e6fa54027e5e4bf17b5c062010ec971dfcb2f9599c2fc4e0944fa7673"
+digest = "sha256:79c01b6e49fe400020dcb428eace7656491fa8ed7132c57f980ad49ac3a14bf5"
 
 [[tasks]]
 name = "wandr/uk-tax-software-evidence"
-digest = "sha256:da62a022af12b7e111190db1848cbdbdf912308d245cfa52e77e3d7f48f487fe"
+digest = "sha256:f7422a9c05908dd6dd585b8f0cc4e9672489e35f26544777e8cd49d22e03ffc2"
 
 [[tasks]]
 name = "wandr/uli-council-footprints"
-digest = "sha256:eaa077a085ab53ca8ba9c531302b2cf95958d2cae70e6e148e6145fdd4e6fce8"
+digest = "sha256:19e3478f5fdb313b0336834baab2500b5a7edf27cd51a832c3df2832d47167a0"
 
 [[tasks]]
 name = "wandr/university-application-fees"
-digest = "sha256:05a7fc61ebfe1fb51de7293d399dd37bfdd39875a09d01f0ade182488f0682d7"
+digest = "sha256:11b404f128af03eded83e012de2c8007983efb90fa807cd0643b01795bddf5f2"
 
 [[tasks]]
 name = "wandr/upc-offering-mechanics"
-digest = "sha256:4c34cf2986a6abd6cca111c5c0c1d4c71fcb0b8069f83f812e8a995bd52717cf"
+digest = "sha256:515685e860f8f9fad48fdf37138363dd1d38ed59963569de1e632be2ec93364f"
 
 [[tasks]]
 name = "wandr/us-bar-prior-discipline-rules"
-digest = "sha256:533b08cdf1c5820b2f87b0b7ad408b9581cd4130ced330f6d9718c8e158e30f1"
+digest = "sha256:23023d89d9720e5041e072426e6075d687b7714715050040d086947c92254b79"
 
 [[tasks]]
 name = "wandr/us-brand-leadership"
-digest = "sha256:3578e21048456ca4e4615d6180b7b0ff97ca48ceccb3aa6d012ca63670657f7a"
+digest = "sha256:8fa166d4bfe293ddd48d6cf024b65d0a3e31cbd756adc5a7477a17e464e579de"
 
 [[tasks]]
 name = "wandr/us-cardiac-surgery-signals"
-digest = "sha256:60da4fb5a65b4e275adc34917728b8c0cd75de29f583aa830d904670f17dc92d"
+digest = "sha256:75dde12cd5e059d687a9b879f5a50d9c616f989d87eb8cd958eb220c39bbba5a"
 
 [[tasks]]
 name = "wandr/us-government-grants"
-digest = "sha256:53cad8833037527103343883215b5807a1d3399b3d8c5c88d573a2ca12987c42"
+digest = "sha256:9be373066850fd8936bb934121931fd1b5cb4e45eb33b633acbbd8af3e5111fb"
 
 [[tasks]]
 name = "wandr/us-lng-projects"
-digest = "sha256:8e554c3ed71ee580f7e803ce70650b9f54f05b2e9263d779f4f92188425107da"
+digest = "sha256:90a872a5d60d9799e23e584b6da596104b60da82afc936984ebb40ebd0e5ffd1"
 
 [[tasks]]
 name = "wandr/us-military-and-us-flagged-vessel-registry"
-digest = "sha256:cdfdd06f8751a7f0e5e5e725bb61a0e66a19cc49a24e72eef477d4ae7330ac71"
+digest = "sha256:b85388c0ddf28f357e6547631f6a03caa0352b7e64c63520aed7886ed4f84f97"
 
 [[tasks]]
 name = "wandr/us-msp-mssp"
-digest = "sha256:eb251f26a1ebf7849024164b91d93edfa8234b28e20d2ad60e156bafe37e5319"
+digest = "sha256:591856cad52064a39f98c56bea80f4db8171f710bde43fccb5440936c047d70a"
 
 [[tasks]]
 name = "wandr/us-outplacement-provider-public-capability-provenance"
-digest = "sha256:12c5871fe8621ba55868f86594884878aded76504f88caa123d69621dcb15dc5"
+digest = "sha256:1afe0eeafec28e8e041f2c9aabc1400b47a30bfb2800ce93de13afa258ffe71c"
 
 [[tasks]]
 name = "wandr/us-pfas-projects"
-digest = "sha256:20b0a8cb17ecd99310671e55130fe5d949ed9f81a32e8e8f1e0131f47c5d4713"
+digest = "sha256:2d726ffac3886fa0106849b2badbe333bde6ab904ef9a99e1aab9eb4358957b3"
 
 [[tasks]]
 name = "wandr/us-robotics-ai-seed-funding"
-digest = "sha256:4a4f12cdb98b63aae041892858fea0b597c4d2763f043ea777b4743a29565516"
+digest = "sha256:71b1ec4490b8b1a43a4fbcfac45e9cb8d119fee4408252efaed2e0eaf5ba920a"
 
 [[tasks]]
 name = "wandr/us-solar-manufacturing"
-digest = "sha256:dd7794983eab04931646db7978b25eaa40d964d9f82adcaed5e3d9cbdd433106"
+digest = "sha256:4c2a2ba5e52f1de439066d2dd68f19e242e2ffa98d425cf6f415b61fc96e959e"
 
 [[tasks]]
 name = "wandr/usports-basketball-coaches"
-digest = "sha256:b887e7fa9af6c1cf190a3a815219cffdfbc9ae5b9c4f3b135924fc3c548ca140"
+digest = "sha256:97b5ff4db65650cce2d6991a01f3aa49be7c2cd2ba26741683c94357d3085046"
 
 [[tasks]]
 name = "wandr/uv-printer-offers"
-digest = "sha256:967c994a5836f9930ae7301c7fd7e9d921a3e0be8ffab27e2af85378b12a4e42"
+digest = "sha256:9c896cec61d22301a1ff2376f4d8a80bca4c662a7d887cd853a2e2fbd0ac22d4"
 
 [[tasks]]
 name = "wandr/va-provider-pricing"
-digest = "sha256:4ceab623505448498257b98648785d04adf575253a0db02650ac7fcc4f2e37f7"
+digest = "sha256:e53e9079553f6da1d2a3cf0209adb2ea7fc2343913d1e497b2a9cd3c4577b3bb"
 
 [[tasks]]
 name = "wandr/victorian-uni-acts"
-digest = "sha256:13da1ecfa74e63aba607941038639c544c37e2126db55bcc7ed1e8992424b051"
+digest = "sha256:f76ab5a980a621fe912a9015fa96464ba827bdce5166d03a1baa4d98d57d146f"
 
 [[tasks]]
 name = "wandr/vietnam-tile-slabs"
-digest = "sha256:9154e8b87aeb8f61946df21865c69b77511898d948cf9c24216062db52020f06"
+digest = "sha256:481847224e73902ebcb613892637425aaa7dc85f1f6161bcbd4b7fa2446b4fb2"
 
 [[tasks]]
 name = "wandr/virginia-k12-districts"
-digest = "sha256:4e0a4d186f62f015cddb83572f7b581d35459734a5bcbbd4b86ac6e82922b29a"
+digest = "sha256:398a8f9d12105f6a23bd80b1e9865428e2981667bc05c66b23e13031b00a2cf4"
 
 [[tasks]]
 name = "wandr/voss-evanger-place-paths"
-digest = "sha256:8cd80364a7f1656163fba0a85bdf67b78384c5c49c316141304723387362600f"
+digest = "sha256:e77af4bf9e732a40fd8690f17940faf98baa514fd9696d8219a4c21876c829a6"
 
 [[tasks]]
 name = "wandr/wa-grocery-distributor-capability-provenance"
-digest = "sha256:b3baec1104bcb0896a5c4f1d8dfe8ee73328ab10b9b72a7f2cd7ba07e8c50e82"
+digest = "sha256:6548639ee11d4c5a3b763c92a575a05116a9c5278ca0740d51dae970e1f8f55c"
 
 [[tasks]]
 name = "wandr/warehouse-automation-public-evidence"
-digest = "sha256:dd76e6f29732a193c91b0d9e19adf144d5d664aebba3bf2ef38286fc5b31bfb8"
+digest = "sha256:e3223d65008d900bf92b34cdf3a86ab53f28e550cc5149ff1c718a4348c9ecd4"
 
 [[tasks]]
 name = "wandr/wartsila-engagements"
-digest = "sha256:c897a75b477d8bf0e6bf10fa0bb244a70e0c1602c416d0a78ab31637e10ea7da"
+digest = "sha256:39325dba89dd4ea1c8cfe1d65d1ecc2f3101c29b1ca1239d31c35fc72fc305cc"
 
 [[tasks]]
 name = "wandr/watchlist-eod-quotes"
-digest = "sha256:37f413ca2cb113dc083522a2499ceea5d91d3fdfcd8d5d066f8ee1a5b2f4d3ce"
+digest = "sha256:61cc745c56e860bbec250190f39ddb7ece91dd6fc3501623c53a53c60c98d0b4"
 
 [[tasks]]
 name = "wandr/wealthtech-platform-claims"
-digest = "sha256:79a25f699330b6e8f42ddda769c54924deb29d9568082b53286afdf0833714ca"
+digest = "sha256:1758a43ae37e74e6ac26d68aa6e171535daecf8575a8e9e28c8460f957d74645"
 
 [[tasks]]
 name = "wandr/webai-platform-customer-sector-public-scout"
-digest = "sha256:af081e9e6ff91794760d350c6884030383f60bcd0cf6fb9147176eb6ec2c3226"
+digest = "sha256:d69f7f722d513d65b751258f83c374c1a7d5437f07005dba9f611102d41eb31f"
 
 [[tasks]]
 name = "wandr/window-tinting-laws-worldwide"
-digest = "sha256:754b419c7dae77c11772c24e0ca1c22e92eb02b542fe96ca18a20aac09aaeb72"
+digest = "sha256:e763c41d3d253bbc7f46a04b4b07ffc9e2f4bc9601fe62981dba1a2d2ea69c83"
 
 [[tasks]]
 name = "wandr/work-visa-rule-changes"
-digest = "sha256:0918ac72d900c1d386d73a93970537ae91285fd694814e44034ef4b37c7c93fe"
+digest = "sha256:8bc1a7adb9be1a8d076fc2a1a35684bb9a857fedcefc30e026e125aa4e5b1887"
 
 [[tasks]]
 name = "wandr/wru-rugby-clubs-wales"
-digest = "sha256:8252391e60c1818e505e728533a60c7283cb05b963aeb7caa8d3c9c8f4bb34f2"
+digest = "sha256:118f2bfb39e9fc4c44aef4304f42d27d053f7f152b9f56069d5fed48dd965772"
 
 [[tasks]]
 name = "wandr/xactimate-esx-public-tool-claim-provenance-atlas"
-digest = "sha256:31107d8d68004e7a29ce40a79d9a08bd6aad98d6ea182be2c077f65726dac0f5"
+digest = "sha256:c1fce678c13061ab5610cc52dd9052cd9b2c8a3a413eb1f64d9586ec5257ad34"
 
 [[tasks]]
 name = "wandr/y-dna-haplogroup-clades"
-digest = "sha256:971367b995bebbf5c69bf398febe498ab82546bcf2b4fc22ad84a08e5eb60827"
+digest = "sha256:7a8b6de345d88a5383e7cf3421d408900f7275764ed004a5c9d2783d4b4a5245"
 
 [[tasks]]
 name = "wandr/ai-humanizer-public-claim-provenance"
-digest = "sha256:6c78bf5cd9e3d50cfaa73eec4ecd2417df06a544e62da297babf420bc4528a3b"
+digest = "sha256:c0a323a921d643860cc1d38d28f78dffe29b864beaf32092be933c6895970f07"
 
 [[tasks]]
 name = "wandr/airbnb-fullstack-perplexity-fit"
-digest = "sha256:4d9f56be8e427bfc9ad892cce8b8bdcece76fbdffd1bddd1c2a3b5af6b37af09"
+digest = "sha256:5b5f3974b3dd99e3b8dc2a8367e380a080f8c14f78dc648a9e8cb1877f827826"
 
 [[tasks]]
 name = "wandr/au-qs-service-corroboration"
-digest = "sha256:d5a386fc31b2f94d743c780163b8e9ac60efb456e990718ec12c95c87200be1b"
+digest = "sha256:00dac61346c68052d46a8be393e76e6e51e74c78ec0ed0b19a1e1428985f639e"
 
 [[tasks]]
 name = "wandr/bachir-doha-brand-competitors"
-digest = "sha256:c4acbb02ecd1b4d0286314c7ed8ca3cdd2b1ddeaf3d9f95ade6f211bfa691ace"
+digest = "sha256:892d2fad22a90948cd0fc3b5bd226d717d7dcfd4fc5ba206cd7e3a812a4c6fd1"
 
 [[tasks]]
 name = "wandr/content-agency-hiring"
-digest = "sha256:590aaf82a30975e3d3adf440f69b7cf2507d3dd26548e86d44baa46ab98b6563"
+digest = "sha256:d11052f888e021944b69cbd168cbd1c3ba8a7111c8a9d818626e94e4c1e5b5ce"
 
 [[tasks]]
 name = "wandr/data-import-vendor-public-evidence-atlas"
-digest = "sha256:296897f46c108b9be19514c352755a83cd35915180433e54ca271f2144049053"
+digest = "sha256:d5b7727d5bf01d288b95901613c4322df617f1215c7bbbd008375bb95713be59"
 
 [[tasks]]
 name = "wandr/forbes-250-claims"
-digest = "sha256:e41893021524ace553a4c5a07eafbc267bdce3fcccb637515c9f45804a770fd0"
+digest = "sha256:7beb4e16b9ec07b82bba465b18d8620709545013bd61b10e94703a986e6c602d"
 
 [[tasks]]
 name = "wandr/forbes-250-cross"
-digest = "sha256:bd5acbde18df44ae07b261d5cd665d28972b91ee4cb347d2c83cb8a558ae8ce6"
+digest = "sha256:aedcf93eccb7f04558d2ab787be2c66e8d7b2d0da1e439220676906727a78c56"
 
 [[tasks]]
 name = "wandr/forbes-250-errors"
-digest = "sha256:be837898d71408c0bf7b21f11fd2a4f39b706a7c781a5f3fd419a1a1947b7fce"
+digest = "sha256:edf09154c134d2dd474f29b9612516e5e77d4b316fe8f597d5ba93573b5f6d64"
 
 [[tasks]]
 name = "wandr/former-us-solicitor-general-private-practice"
-digest = "sha256:dcad965aa63a982434c747ecce81463dffecb0a66faa122bae6d1eba503ada9f"
+digest = "sha256:538f5ced696b531b2673292e950ac72615e1396a7c64fb97a5b0c0fa3880ebff"
 
 [[tasks]]
 name = "wandr/former-yandex-now-meta"
-digest = "sha256:5d939af4ad2518989f798fb3d925529005a25c5c5ed717350c6bdbba3c6bc903"
+digest = "sha256:bd378f72c73855e59c0329f1583da805d8d8eb5032bddf07fcf39b74399afb15"
 
 [[tasks]]
 name = "wandr/google-london-inference"
-digest = "sha256:4e59aa54a761a90da0612be396f2276723c71bcab8ffaae945580eff8862844b"
+digest = "sha256:dee8c11b0a91ca755825bdb8176bda1dbf6fd3b31045d610d925690562289888"
 
 [[tasks]]
 name = "wandr/hong-kong-school-offices"
-digest = "sha256:17546215beaacc391ea588c3bac04df7b17fcfcac43de2adbd19990d74b53278"
+digest = "sha256:8f565463341f83dc5bbc98c841f17244e9ac7dc6571a56eb7219caba12af4165"
 
 [[tasks]]
 name = "wandr/japan-auto-tech-speaker-sales-leads"
-digest = "sha256:805854b82cd0e88e5dbbb3b1dc342c5248525d7c623b42d1eb18b2c19c5513ad"
+digest = "sha256:6e7fc15411def0873860e88662be3f4116d0d73a92d6e75d66a430b87cdbf869"
 
 [[tasks]]
 name = "wandr/mipt-ml-engineers"
-digest = "sha256:d2bfdaecec2d374de9dcdac695a2dabd3cc0d3d0224a58b31bdaae4d9654ef83"
+digest = "sha256:01b3eb20e8dc27e0df164db05f62ce9c79f61ad023c8e968e8215e56d399cd7f"
 
 [[tasks]]
 name = "wandr/multinational-office-presence"
-digest = "sha256:9bfefe11812d4fa52ef3bedfcf8ba7bbd076297b3f1ae1be721e7298459b6dba"
+digest = "sha256:22c9f11083f0ad16e4f1d57441f6d38815a77f3e01e6b112cf66c6c6a2c8bad1"
 
 [[tasks]]
 name = "wandr/nj-hib-school-contacts"
-digest = "sha256:cca1422cc767d8eeedb7e3c9daea3e8508002c949d3942b46e51d4672a1fe48c"
+digest = "sha256:1b52709a692ca8d0372261ba264eb8571386b2fbccf51c28125db79bc9acfd67"
 
 [[tasks]]
 name = "wandr/pediatric-daf-grant-foundations"
-digest = "sha256:289f2f3b0cbe8bb9679ff0b749fdc0bf8281df92ee720b3afcd6251c2c141120"
+digest = "sha256:b2617807bbbfccd7b83fd67147e4c380ed5e5c1e003e1bb8b994fdf87d4df147"
 
 [[tasks]]
 name = "wandr/perplexity-elite-schools"
-digest = "sha256:1b9613935f6fd91ae617de2ca80610dff6d358489d8e3098c71aca80cd25f37f"
+digest = "sha256:385d6f67a793260595e8a3aa4f4becc327e1265fb41c08697e4b753b1c665f0e"
 
 [[tasks]]
 name = "wandr/us-brand-executive-role-evidence"
-digest = "sha256:f5702b8fea27f7591a0973340df719bd0f87e80f48194f6c046871f8bf18848d"
+digest = "sha256:3527c1c0d30801508800043fb5769cf97cb0d5c8521ee05d99dfcd18dd1df701"
 
 [[tasks]]
 name = "wandr/vp-marketing-saas"
-digest = "sha256:1912c63fd544296fcd412cf23a507d888accf189e3bfe3c04e08a016a9c02e29"
+digest = "sha256:3501ba59ef8df676c03b025e84f49560459c239d604e6667fc1b9e98532c67e0"
 
 [[tasks]]
 name = "wandr/vp-marketing-saas-historical"
-digest = "sha256:072333c963a7e724a689b813618816dfede1493694b78f0f6549d8c2f45be0be"
+digest = "sha256:fcf3a0db7433cb645a9c2fad7c3664d4454ca90d2ce5193ebd8b6d0716959893"
